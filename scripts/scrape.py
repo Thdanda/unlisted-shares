@@ -46,7 +46,43 @@ def find_card(anchor):
     return node
 
 
+NOISE_RE = re.compile(r"^(indicative|enquire(?: to buy)?|not available|notify me|details(?:\s*[→>›»])?)$", re.I)
+INITIALS_RE = re.compile(r"^[A-Z0-9]{1,3}$")
+
+
 def parse_card(card, href):
+    """Structure-independent: drop price/labels/initials, first line left = name, next = sector."""
+    lines = [s.strip() for s in card.stripped_strings if s.strip()]
+    text = " ".join(lines)
+    price = parse_price(text)
+    keep = []
+    for s in lines:
+        s2 = PRICE_RE.sub("", s).strip()
+        if not s2 or NOISE_RE.match(s2) or INITIALS_RE.match(s2):
+            continue
+        keep.append(s2)
+    img = card.find("img")
+    logo = urljoin(BASE, img["src"]) if img and img.get("src") else None
+    slug = href.rstrip("/").split("/")[-1]
+    name = keep[0] if keep else ""
+    if not name and img is not None:
+        name = re.sub(r"\s+logo$", "", img.get("alt", ""))
+    if not name:
+        name = slug.replace("-", " ").title()  # last resort: never drop a share
+    low = text.lower()
+    status = "Not available" if ("not available" in low or "notify me" in low) else ("Available" if ("enquire" in low) else "Unknown")
+    return {
+        "slug": slug,
+        "name": name,
+        "sector": keep[1] if len(keep) > 1 else "",
+        "price": price,
+        "status": status,
+        "logo": logo,
+        "url": urljoin(BASE, href),
+    }
+
+
+def parse_card_old(card, href):
     lines = [s.strip() for s in card.stripped_strings if s.strip()]
     price_idx = next((i for i, s in enumerate(lines) if PRICE_RE.search(s)), None)
     price = parse_price(lines[price_idx]) if price_idx is not None else None
@@ -90,15 +126,21 @@ def parse_card(card, href):
 def parse_page(html):
     soup = BeautifulSoup(html, "html.parser")
     out = {}
+    links = 0
     for a in soup.find_all("a", href=True):
         href = a["href"].replace(BASE, "")
         if not SLUG_RE.match(href):
             continue
-        if "details" not in a.get_text(" ", strip=True).lower():
+        card = find_card(a)
+        ctext = card.get_text(" ", strip=True).lower()
+        if not ("details" in a.get_text(" ", strip=True).lower()
+                or "enquire" in ctext or "notify me" in ctext):
             continue
-        item = parse_card(find_card(a), href)
-        if item["name"]:
-            out[item["slug"]] = item
+        links += 1
+        item = parse_card(card, href)
+        out.setdefault(item["slug"], item)  # first occurrence (main list) wins
+    if links != len(out):
+        print(f"  note: {links} share links but {len(out)} unique shares on this page")
     return list(out.values())
 
 
