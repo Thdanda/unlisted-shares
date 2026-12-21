@@ -1,0 +1,13 @@
+{
+ "updated": "2026-12-21T17:56:00+00:00",
+ "source": "https://unlistedzone.com/shares",
+ "count": 6,
+ "shares": [
+  {"slug":"msei-share-price-buy-sell-unlisted-shares-of-msei-metropolitan-stock-exchange","name":"Metropolitan Stock Exchange (MSEI) Unlisted Shares","sector":"Financial Services","price":6.75,"status":"Available","logo":null,"url":"https://unlistedzone.com/shares/msei-share-price-buy-sell-unlisted-shares-of-msei-metropolitan-stock-exchange"},
+  {"slug":"zepto-share-price-buy-sell-unlisted-shares","name":"Zepto Unlisted Shares (Equity)","sector":"E-Commerce & Internet","price":26.5,"status":"Available","logo":null,"url":"https://unlistedzone.com/shares/zepto-share-price-buy-sell-unlisted-shares"},
+  {"slug":"csk-share-price-buy-sell-unlisted-shares","name":"CHENNAI SUPER KINGS CRICKET LIMITED","sector":"Media & Entertainment","price":244,"status":"Available","logo":null,"url":"https://unlistedzone.com/shares/csk-share-price-buy-sell-unlisted-shares"},
+  {"slug":"parag-parikh-financial-advisory-services-share-price-buy-sell-online","name":"Parag Parikh Financial Advisory Services Ltd. (PPFAS)","sector":"Financial Services","price":18250,"status":"Available","logo":null,"url":"https://unlistedzone.com/shares/parag-parikh-financial-advisory-services-share-price-buy-sell-online"},
+  {"slug":"national-commodity-derivatives-exchange-ncdex-limited-unlisted-shares","name":"National Commodity & Derivatives Exchange (NCDEX) Limited Unlisted Shares","sector":"Financial Services","price":288,"status":"Available","logo":null,"url":"https://unlistedzone.com/shares/national-commodity-derivatives-exchange-ncdex-limited-unlisted-shares"},
+  {"slug":"air-india-sats-airport-services-private-limited","name":"Air India SATS Airport Services Private Limited","sector":"Aviation","price":0,"status":"Not available","logo":null,"url":"https://unlistedzone.com/shares/air-india-sats-airport-services-private-limited"}
+ ]
+}

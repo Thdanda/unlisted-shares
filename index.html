@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unlisted Shares India – Indicative Price List</title>
+<meta name="description" content="Daily-updated list of unlisted and pre-IPO shares in India with indicative prices.">
+<style>
+  :root{--bg:#f6f7f9;--card:#fff;--text:#1a1d23;--muted:#667085;--line:#e4e7ec;--accent:#0b6b4f;--accent-soft:#e3f3ed;--warn:#b42318;}
+  @media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#171b21;--text:#eceff3;--muted:#98a2b3;--line:#262c35;--accent:#4cc79a;--accent-soft:#16312a;--warn:#f97066;}}
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+  .wrap{max-width:1100px;margin:0 auto;padding:20px 16px 48px}
+  h1{font-size:24px;margin:8px 0 2px}
+  .sub{color:var(--muted);margin:0 0 16px}
+  .tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+  input,select{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text)}
+  input{flex:1 1 240px}
+  .meta{color:var(--muted);font-size:13px;margin-bottom:12px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
+  .top{display:flex;gap:10px;align-items:center}
+  .logo{width:40px;height:40px;border-radius:10px;object-fit:contain;background:#fff;border:1px solid var(--line);flex:none;display:grid;place-items:center;font-weight:600;color:var(--muted)}
+  .name{font-weight:600;line-height:1.25}
+  .sector{font-size:12px;color:var(--muted)}
+  .price{font-size:22px;font-weight:700}
+  .price small{font-size:11px;font-weight:500;color:var(--muted);margin-left:4px}
+  .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+  .tag{font-size:12px;padding:3px 9px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
+  .tag.na{background:transparent;border:1px solid var(--line);color:var(--muted)}
+  a.btn{font-size:13px;color:var(--accent);text-decoration:none;font-weight:600}
+  a.btn:hover{text-decoration:underline}
+  .empty{padding:40px;text-align:center;color:var(--muted)}
+  footer{margin-top:28px;font-size:12px;color:var(--muted)}
+  footer b{color:var(--warn)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Unlisted Shares – Indicative Price List</h1>
+  <p class="sub">All unlisted and pre-IPO shares, refreshed automatically every day.</p>
+
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search company or sector…" autocomplete="off">
+    <select id="sector"><option value="">All sectors</option></select>
+    <select id="sort">
+      <option value="name">Sort: Name A–Z</option>
+      <option value="price-desc">Price: high to low</option>
+      <option value="price-asc">Price: low to high</option>
+    </select>
+    <select id="avail">
+      <option value="">All availability</option>
+      <option value="Available">Available</option>
+      <option value="Not available">Not available</option>
+    </select>
+  </div>
+
+  <div class="meta" id="meta">Loading…</div>
+  <div class="grid" id="grid"></div>
+
+  <footer>
+    <p><b>Disclaimer:</b> Prices are indicative and taken from
+    <a href="https://unlistedzone.com/shares" target="_blank" rel="noopener">unlistedzone.com</a>.
+    This page is for information only, is not investment advice and is not a trading platform.
+    Unlisted shares are illiquid and risky; do your own research and consult a SEBI-registered adviser.</p>
+  </footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let ALL = [];
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inr = n => n == null ? "–" : "₹" + n.toLocaleString("en-IN", {maximumFractionDigits: 2});
+const initials = n => n.split(/\s+/).slice(0, 2).map(w => w[0]).join("").toUpperCase();
+
+function render() {
+  const q = $("q").value.trim().toLowerCase();
+  const sec = $("sector").value, av = $("avail").value, sort = $("sort").value;
+  let list = ALL.filter(s =>
+    (!q || (s.name + " " + s.sector).toLowerCase().includes(q)) &&
+    (!sec || s.sector === sec) && (!av || s.status === av));
+  list.sort((a, b) => {
+    if (sort === "price-desc") return (b.price ?? -1) - (a.price ?? -1);
+    if (sort === "price-asc") return (a.price ?? Infinity) - (b.price ?? Infinity);
+    return a.name.localeCompare(b.name);
+  });
+  $("grid").innerHTML = list.length ? list.map(s => `
+    <div class="card">
+      <div class="top">
+        ${s.logo ? `<img class="logo" src="${esc(s.logo)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=logo>${esc(initials(s.name))}</div>'">`
+                 : `<div class="logo">${esc(initials(s.name))}</div>`}
+        <div><div class="name">${esc(s.name)}</div><div class="sector">${esc(s.sector)}</div></div>
+      </div>
+      <div class="price">${inr(s.price)}<small>indicative</small></div>
+      <div class="row">
+        <span class="tag ${s.status === "Available" ? "" : "na"}">${esc(s.status)}</span>
+        <a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Details →</a>
+      </div>
+    </div>`).join("") : `<div class="empty">No shares match your search.</div>`;
+  $("meta").textContent = `Showing ${list.length} of ${ALL.length} shares` + (window.__updated ? ` · Last updated ${window.__updated}` : "");
+}
+
+fetch("data/shares.json", {cache: "no-cache"})
+  .then(r => r.json())
+  .then(d => {
+    ALL = d.shares;
+    window.__updated = new Date(d.updated).toLocaleString("en-IN", {dateStyle: "medium", timeStyle: "short"});
+    [...new Set(ALL.map(s => s.sector).filter(Boolean))].sort()
+      .forEach(s => $("sector").insertAdjacentHTML("beforeend", `<option>${esc(s)}</option>`));
+    render();
+  })
+  .catch(() => { $("meta").textContent = "Could not load data/shares.json. If you opened this file directly, serve it over http (e.g. python -m http.server) or use GitHub Pages."; });
+
+["q", "sector", "sort", "avail"].forEach(id => $(id).addEventListener("input", render));
+</script>
+</body>
+</html>
