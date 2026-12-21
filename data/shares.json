@@ -1,22 +1,40 @@
 {
- "updated": "2026-12-21T18:14:47+00:00",
+ "updated": "2026-12-21T18:20:32+00:00",
  "source": "https://unlistedzone.com/shares",
- "count": 221,
+ "count": 274,
  "shares": [
+  {
+   "slug": "63sats-cybertech-limited",
+   "name": "63sats Cybertech Limited",
+   "sector": "Cybersecurity",
+   "price": 24.95,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/63sats-cybertech-limited"
+  },
   {
    "slug": "buy-sell-share-price-a-v-thomas-co-limited-unlisted-shares",
    "name": "A V Thomas & Co. Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 12500.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af46-7085-aea7-0760f54c47c0.webp?v=1782954193",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-a-v-thomas-co-limited-unlisted-shares"
   },
   {
+   "slug": "abans-investment-managers-limited",
+   "name": "Abans Investment Managers Limited",
+   "sector": "Financial Services",
+   "price": 2500.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/abans-investment-managers-limited"
+  },
+  {
    "slug": "absolute-projects-india-limited",
    "name": "Absolute Projects (India) Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Energy & Power",
+   "price": 82.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b01f-7c4f-9c96-0d5ac31a49d6.webp?v=1782954318",
    "url": "https://unlistedzone.com/shares/absolute-projects-india-limited"
@@ -24,8 +42,8 @@
   {
    "slug": "adiance-technologies-unlisted-shares",
    "name": "ADIANCE TECHNOLOGIES Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Electronics",
+   "price": 3350.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff9-7868-8c6d-5ab852a40d85.webp?v=1782954303",
    "url": "https://unlistedzone.com/shares/adiance-technologies-unlisted-shares"
@@ -33,17 +51,35 @@
   {
    "slug": "adtech-systems-limited-unlisted-shares",
    "name": "Adtech Systems Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Security Solutions",
+   "price": 65.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af87-738e-8119-0f7fe94ca979.webp?v=1782954228",
    "url": "https://unlistedzone.com/shares/adtech-systems-limited-unlisted-shares"
   },
   {
+   "slug": "air-india-sats-airport-services-private-limited",
+   "name": "Air India SATS Airport Services Private Limited",
+   "sector": "Aviation",
+   "price": 0.0,
+   "status": "Not available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/air-india-sats-airport-services-private-limited"
+  },
+  {
+   "slug": "airlife-gases-private-limited",
+   "name": "Airlife Gases Private Limited",
+   "sector": "Chemicals",
+   "price": 1825.0,
+   "status": "Not available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/airlife-gases-private-limited"
+  },
+  {
    "slug": "buy-sell-share-price-manjushree-technopack-india-limited-unlisted-shares",
    "name": "Alternicq Limited (Formerly Known as Manjushree Technopack India Limited) Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Packaging",
+   "price": 765.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af6d-7e30-8684-81715bb6149b.webp?v=1782954214",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-manjushree-technopack-india-limited-unlisted-shares"
@@ -51,8 +87,8 @@
   {
    "slug": "ambadi-investments-murugappa-share-price-buy-sell-online",
    "name": "Ambadi Investments Limited (murugappa)",
-   "sector": "",
-   "price": null,
+   "sector": "Investment & Asset Management",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afeb-7f8b-bd45-f0ce087d4c47.webp?v=1782954290",
    "url": "https://unlistedzone.com/shares/ambadi-investments-murugappa-share-price-buy-sell-online"
@@ -60,8 +96,8 @@
   {
    "slug": "amol-minechem-unlisted-shares-buy-sell-online",
    "name": "Amol Minechem Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 900.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afa6-7047-b31c-a515c2f2c608.webp?v=1782954237",
    "url": "https://unlistedzone.com/shares/amol-minechem-unlisted-shares-buy-sell-online"
@@ -69,17 +105,26 @@
   {
    "slug": "amrut-dredging-and-shipping-share-price-buy-sell-online",
    "name": "Amrut Dredging And Shipping Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Logistics",
+   "price": 232.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b024-78ab-bdf9-c5aa389da5ff.webp?v=1782954321",
    "url": "https://unlistedzone.com/shares/amrut-dredging-and-shipping-share-price-buy-sell-online"
   },
   {
+   "slug": "anand-i-power-limited",
+   "name": "Anand I Power Limited",
+   "sector": "Energy & Power",
+   "price": 0.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/anand-i-power-limited"
+  },
+  {
    "slug": "anglo-french-drugs-industries-share-price-buy-sell-online",
    "name": "Anglo-French Drugs & Industries Ltd Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afaa-71e3-a536-baa696da17d2.webp?v=1782954237",
    "url": "https://unlistedzone.com/shares/anglo-french-drugs-industries-share-price-buy-sell-online"
@@ -87,8 +132,8 @@
   {
    "slug": "anheuser-busch-inbev-sabmiller-india-limited-unlisted-shares",
    "name": "Anheuser Busch Inbev (Sabmiller) India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 555.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af47-7754-ba2f-94d780be04c6.webp?v=1782954194",
    "url": "https://unlistedzone.com/shares/anheuser-busch-inbev-sabmiller-india-limited-unlisted-shares"
@@ -96,8 +141,8 @@
   {
    "slug": "anugraha-valve-castings-limited-unlisted-shares",
    "name": "Anugraha Valve Castings Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Metals & Mining",
+   "price": 560.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af47-7dc1-9b83-174b83b2b4b1.webp?v=1782954194",
    "url": "https://unlistedzone.com/shares/anugraha-valve-castings-limited-unlisted-shares"
@@ -105,8 +150,8 @@
   {
    "slug": "apl-metals-unlisted-share-price-buy-sell",
    "name": "APL Metals Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Metals & Mining",
+   "price": 12.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afbc-70b8-8a5a-1d75406a7bdb.webp?v=1782954245",
    "url": "https://unlistedzone.com/shares/apl-metals-unlisted-share-price-buy-sell"
@@ -114,8 +159,8 @@
   {
    "slug": "apollo-fashion-international-unlisted-shares",
    "name": "Apollo Fashion International Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Apparel & Textiles",
+   "price": 42.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afdd-7a58-a13c-f39df2d5c08a.webp?v=1782954275",
    "url": "https://unlistedzone.com/shares/apollo-fashion-international-unlisted-shares"
@@ -123,8 +168,8 @@
   {
    "slug": "apollo-green-energy-limited-unlisted-shares",
    "name": "Apollo Green Energy Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 50.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe4-744a-8406-fab1be2cca5a.webp?v=1782954280",
    "url": "https://unlistedzone.com/shares/apollo-green-energy-limited-unlisted-shares"
@@ -132,8 +177,8 @@
   {
    "slug": "arch-pharmalabs-limited-unlisted-shares",
    "name": "Arch Pharmalabs Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 85.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af8c-7682-b75c-0216a74ecac7.webp?v=1782954232",
    "url": "https://unlistedzone.com/shares/arch-pharmalabs-limited-unlisted-shares"
@@ -141,8 +186,8 @@
   {
    "slug": "archit-nuwood-share-price-buy-sell-online",
    "name": "Archit Nuwood Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Building Materials",
+   "price": 285.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff9-7233-b371-1099656e966e.webp?v=1782954303",
    "url": "https://unlistedzone.com/shares/archit-nuwood-share-price-buy-sell-online"
@@ -150,8 +195,8 @@
   {
    "slug": "arohan-financial-services-unlisted-shares",
    "name": "Arohan Financial Services Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "NBFC",
+   "price": 228.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af48-7b5a-a804-11cdf5d44e59.webp?v=1782954196",
    "url": "https://unlistedzone.com/shares/arohan-financial-services-unlisted-shares"
@@ -159,8 +204,8 @@
   {
    "slug": "asian-hotels-west-share-price-buy-sell-online",
    "name": "Asian Hotels (West) Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Hospitality & Tourism",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b019-7280-8cec-84a456d7af3b.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/asian-hotels-west-share-price-buy-sell-online"
@@ -168,8 +213,8 @@
   {
    "slug": "ask-investment-managers-share-price-buy-sell-online",
    "name": "ASK Investment Managers Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Investment & Asset Management",
+   "price": 735.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff2-7a68-87da-7041dc6a638c.webp?v=1782954298",
    "url": "https://unlistedzone.com/shares/ask-investment-managers-share-price-buy-sell-online"
@@ -177,8 +222,8 @@
   {
    "slug": "buy-sell-share-price-assam-carbon-products-limited-unlisted-shares",
    "name": "Assam Carbon Products Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Chemicals",
+   "price": 425.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af49-7109-a4e5-aab90d1ed9da.webp?v=1782954196",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-assam-carbon-products-limited-unlisted-shares"
@@ -186,8 +231,8 @@
   {
    "slug": "auckland-jute-unlisted-shares-buy-sell-online",
    "name": "Auckland Jute Co. Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 189.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af49-7ea8-a8aa-2418e1a72d4a.webp?v=1782954196",
    "url": "https://unlistedzone.com/shares/auckland-jute-unlisted-shares-buy-sell-online"
@@ -195,8 +240,8 @@
   {
    "slug": "axles-india-limited-unlisted-shares",
    "name": "Axles India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 625.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afa9-721b-b6dc-fefda768f7fd.webp?v=1782954237",
    "url": "https://unlistedzone.com/shares/axles-india-limited-unlisted-shares"
@@ -204,8 +249,8 @@
   {
    "slug": "bagrrys-india-limited-unlisted-shares",
    "name": "Bagrrys India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "FMCG",
+   "price": 2219.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af4b-7352-89f5-a55e62deac5a.webp?v=1782954196",
    "url": "https://unlistedzone.com/shares/bagrrys-india-limited-unlisted-shares"
@@ -213,8 +258,8 @@
   {
    "slug": "buy-sell-bazar-india-unlisted-shares-share-price",
    "name": "Bazar India Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Retail",
+   "price": 24.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af87-7e8e-a348-b6471a014511.webp?v=1782954229",
    "url": "https://unlistedzone.com/shares/buy-sell-bazar-india-unlisted-shares-share-price"
@@ -222,8 +267,8 @@
   {
    "slug": "berar-finance-limited",
    "name": "Berar Finance Limited",
-   "sector": "",
-   "price": null,
+   "sector": "NBFC",
+   "price": 465.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe5-711c-b3ff-68baded5e85f.webp?v=1782954280",
    "url": "https://unlistedzone.com/shares/berar-finance-limited"
@@ -231,8 +276,8 @@
   {
    "slug": "bharat-hotels-limited-share-price-buy-sell-unlisted-shares-of-bharat-hotels",
    "name": "Bharat Hotels Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Hospitality & Tourism",
+   "price": 328.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af4c-77d3-88b2-4549e7ac7e62.webp?v=1782954197",
    "url": "https://unlistedzone.com/shares/bharat-hotels-limited-share-price-buy-sell-unlisted-shares-of-bharat-hotels"
@@ -240,8 +285,8 @@
   {
    "slug": "buy-sell-share-price-bharat-nidhi-bharat-bank-unlisted-shares",
    "name": "Bharat Nidhi (Bharat Bank) Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Media & Entertainment",
+   "price": 12500.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af4c-7f8d-bf03-667af9317e51.webp?v=1782954197",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-bharat-nidhi-bharat-bank-unlisted-shares"
@@ -249,8 +294,8 @@
   {
    "slug": "big-basket-share-price-buy-sell-online",
    "name": "Big Basket Unlisted Shares (Supermarket Grocery Supplies Pvt Ltd)",
-   "sector": "",
-   "price": null,
+   "sector": "E-Commerce & Internet",
+   "price": 1950.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff4-78b7-be28-0c75a98c3dd5.webp?v=1782954299",
    "url": "https://unlistedzone.com/shares/big-basket-share-price-buy-sell-online"
@@ -258,8 +303,8 @@
   {
    "slug": "bira-share-price-buy-sell-unlisted-shares",
    "name": "Bira Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 62.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af4a-773a-a2ef-c151eb36e8c2.webp?v=1782954196",
    "url": "https://unlistedzone.com/shares/bira-share-price-buy-sell-unlisted-shares"
@@ -267,8 +312,8 @@
   {
    "slug": "blsx-shares-price-buy-sell-online",
    "name": "BLSX Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 24.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afc1-71dd-890e-ac5955b7713c.webp?v=1782954245",
    "url": "https://unlistedzone.com/shares/blsx-shares-price-buy-sell-online"
@@ -276,8 +321,8 @@
   {
    "slug": "boat-unlisted-share-imagine-marketing",
    "name": "Boat Unlisted Share (Imagine Marketing)",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 760.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afb7-7f97-a641-a54942b9e1db.webp?v=1782954244",
    "url": "https://unlistedzone.com/shares/boat-unlisted-share-imagine-marketing"
@@ -285,8 +330,8 @@
   {
    "slug": "bolzen-and-mutter-share-price-buy-sell-online",
    "name": "Bolzen and Mutter Unlisted Share",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 385.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afdb-735e-adb7-7889095c6ac7.webp?v=1782954274",
    "url": "https://unlistedzone.com/shares/bolzen-and-mutter-share-price-buy-sell-online"
@@ -294,8 +339,8 @@
   {
    "slug": "bombay-gas-company-limited-unlisted-shares",
    "name": "Bombay Gas Company Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Telecom",
+   "price": 115.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af4d-7ce2-9123-a6c5470f9030.webp?v=1782954197",
    "url": "https://unlistedzone.com/shares/bombay-gas-company-limited-unlisted-shares"
@@ -303,8 +348,8 @@
   {
    "slug": "bombay-swadeshi-stores-limited-unlisted-shares",
    "name": "Bombay Swadeshi Stores Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Apparel & Textiles",
+   "price": 470.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af4e-7356-afbc-a396d6bbab40.webp?v=1782954197",
    "url": "https://unlistedzone.com/shares/bombay-swadeshi-stores-limited-unlisted-shares"
@@ -312,8 +357,8 @@
   {
    "slug": "bootes-impex-tech-share-price-buy-sell-online",
    "name": "Bootes Impex Tech Ltd.",
-   "sector": "",
-   "price": null,
+   "sector": "Construction & Infrastructure",
+   "price": 525.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afec-7f55-ae8a-97c6b60e4ad9.webp?v=1782954292",
    "url": "https://unlistedzone.com/shares/bootes-impex-tech-share-price-buy-sell-online"
@@ -321,8 +366,8 @@
   {
    "slug": "bvg-india-limited-unlisted-share",
    "name": "BVG India Limited Unlisted Share",
-   "sector": "",
-   "price": null,
+   "sector": "Diversified",
+   "price": 475.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af89-7697-8ac0-5671beb9507f.webp?v=1782954230",
    "url": "https://unlistedzone.com/shares/bvg-india-limited-unlisted-share"
@@ -330,8 +375,8 @@
   {
    "slug": "cs-electric-limited-unlisted-shares",
    "name": "C&S Electric Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 1025.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af4e-78ec-9bd5-e8c70efceb9c.webp?v=1782954197",
    "url": "https://unlistedzone.com/shares/cs-electric-limited-unlisted-shares"
@@ -339,17 +384,26 @@
   {
    "slug": "calcutta-stock-exchange-share-price-buy-sell-online",
    "name": "Calcutta Stock Exchange Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Capital Markets",
+   "price": 850.0,
    "status": "Not available",
    "logo": "https://unlistedzone.com/logos/019f092c-af4f-752c-8e9a-f9de42a09c52.webp?v=1782954197",
    "url": "https://unlistedzone.com/shares/calcutta-stock-exchange-share-price-buy-sell-online"
   },
   {
+   "slug": "camac-commercial-company-limited-unlisted-shares",
+   "name": "Camac Commercial Company Limited Unlisted Shares",
+   "sector": "Diversified",
+   "price": 35000.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/camac-commercial-company-limited-unlisted-shares"
+  },
+  {
    "slug": "capgemini-technology-services-india-limited-unlisted-shares",
    "name": "Capgemini Technology Services India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Technology",
+   "price": 8750.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af50-71e1-890e-e685f0b59bb7.webp?v=1782954203",
    "url": "https://unlistedzone.com/shares/capgemini-technology-services-india-limited-unlisted-shares"
@@ -357,8 +411,8 @@
   {
    "slug": "care-health-previously-religare-health-insurance-company-limited-unlisted-shares-buy-sell-share-price",
    "name": "Care Health Insurance Company Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Insurance",
+   "price": 134.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af50-7a4c-866e-8dc727f22175.webp?v=1782954204",
    "url": "https://unlistedzone.com/shares/care-health-previously-religare-health-insurance-company-limited-unlisted-shares-buy-sell-share-price"
@@ -366,8 +420,8 @@
   {
    "slug": "buy-sell-share-price-carrier-airconditioning-refrigeration-unlisted-shares",
    "name": "Carrier Airconditioning & Refrigeration Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 515.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af51-787a-971a-9daa4bea8272.webp?v=1782954204",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-carrier-airconditioning-refrigeration-unlisted-shares"
@@ -375,8 +429,8 @@
   {
    "slug": "cheelizza-pizza-share-price-by-sell-online",
    "name": "Cheelizza Pizza Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 14.25,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b010-70d8-812d-75871a2c155d.webp?v=1782954310",
    "url": "https://unlistedzone.com/shares/cheelizza-pizza-share-price-by-sell-online"
@@ -384,8 +438,8 @@
   {
    "slug": "csk-share-price-buy-sell-unlisted-shares",
    "name": "CHENNAI SUPER KINGS CRICKET LIMITED",
-   "sector": "",
-   "price": null,
+   "sector": "Media & Entertainment",
+   "price": 244.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af52-7062-bab7-12a35f2bae27.webp?v=1782954204",
    "url": "https://unlistedzone.com/shares/csk-share-price-buy-sell-unlisted-shares"
@@ -393,8 +447,8 @@
   {
    "slug": "claps-oiltech-unlisted-share",
    "name": "Claps Oiltech Unlisted Share",
-   "sector": "",
-   "price": null,
+   "sector": "Oil & Gas",
+   "price": 46.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afdb-7cb2-a499-60d2a9dd5f4a.webp?v=1782954274",
    "url": "https://unlistedzone.com/shares/claps-oiltech-unlisted-share"
@@ -402,8 +456,8 @@
   {
    "slug": "buy-sell-cochin-international-airport-shares-for-sale-share-price-shareholders",
    "name": "Cochin International Airport Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Aviation",
+   "price": 440.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af40-721b-9600-7e56ea68233e.webp?v=1782954181",
    "url": "https://unlistedzone.com/shares/buy-sell-cochin-international-airport-shares-for-sale-share-price-shareholders"
@@ -411,17 +465,26 @@
   {
    "slug": "core-energy-systems-share-price-buy-sell-online",
    "name": "Core Energy Systems Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 15750.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b022-7ace-a52c-f84fd54e87b3.webp?v=1782954321",
    "url": "https://unlistedzone.com/shares/core-energy-systems-share-price-buy-sell-online"
   },
   {
+   "slug": "cosmic-pv-power-limited",
+   "name": "Cosmic PV Power Limited",
+   "sector": "Energy & Power",
+   "price": 184.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/cosmic-pv-power-limited"
+  },
+  {
    "slug": "cremica-food-industries-share-price-buy-sell-online",
    "name": "Cremica Food Industries Limited",
-   "sector": "",
-   "price": null,
+   "sector": "FMCG",
+   "price": 175.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b022-70ed-8b4e-4ce5d8a3be28.webp?v=1782954321",
    "url": "https://unlistedzone.com/shares/cremica-food-industries-share-price-buy-sell-online"
@@ -429,17 +492,26 @@
   {
    "slug": "ctr-manufacturing-industries-limited-unlisted-shares",
    "name": "CTR Manufacturing Industries Limited Unlisted Share",
-   "sector": "",
-   "price": null,
+   "sector": "Capital Goods",
+   "price": 16198.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af91-7e1b-8c16-a3fb665300fb.webp?v=1782954235",
    "url": "https://unlistedzone.com/shares/ctr-manufacturing-industries-limited-unlisted-shares"
   },
   {
+   "slug": "cult-fit-limited",
+   "name": "Cult.fit Limited",
+   "sector": "Fitness & Wellness",
+   "price": 148.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/cult-fit-limited"
+  },
+  {
    "slug": "dalmia-bharat-refractory-unlisted-shares-price",
    "name": "Dalmia Bharat Refractories Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Diversified",
+   "price": 188.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afb8-76c8-99f8-1a8d2d9056a2.webp?v=1782954245",
    "url": "https://unlistedzone.com/shares/dalmia-bharat-refractory-unlisted-shares-price"
@@ -447,8 +519,8 @@
   {
    "slug": "dantech-digital-dental-solutions-private-limited",
    "name": "Dantech Digital Dental Solutions Private Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 450.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afd4-74ee-9bb8-0474de6935b1.webp?v=1783471784",
    "url": "https://unlistedzone.com/shares/dantech-digital-dental-solutions-private-limited"
@@ -456,8 +528,8 @@
   {
    "slug": "delta-galaxy-unlisted-shares",
    "name": "Delta Galaxy Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Construction & Infrastructure",
+   "price": 32.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afd5-76f2-b848-25727df6087e.webp?v=1782954257",
    "url": "https://unlistedzone.com/shares/delta-galaxy-unlisted-shares"
@@ -465,17 +537,35 @@
   {
    "slug": "deys-medical-stores-mfg-limited-unlisted-shares",
    "name": "Deys Medical Stores (Mfg) Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 539.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af8a-7cfb-bfaf-0b6c305560b9.webp?v=1782954232",
    "url": "https://unlistedzone.com/shares/deys-medical-stores-mfg-limited-unlisted-shares"
   },
   {
+   "slug": "dfm-foods-limited",
+   "name": "DFM Foods Limited",
+   "sector": "FMCG",
+   "price": 350.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/dfm-foods-limited"
+  },
+  {
+   "slug": "dhl-express-india-private-limited",
+   "name": "DHL Express (India) Private Limited",
+   "sector": "Logistics",
+   "price": 0.0,
+   "status": "Not available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/dhl-express-india-private-limited"
+  },
+  {
    "slug": "buy-sell-share-price-digvijay-finlease-unlisted-shares",
    "name": "Digvijay Finlease Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Investment & Asset Management",
+   "price": 1750.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af5b-74e3-a75d-1f230ff5ec40.webp?v=1782954207",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-digvijay-finlease-unlisted-shares"
@@ -483,8 +573,8 @@
   {
    "slug": "down-town-hospital-limited-unlisted-shares",
    "name": "Down Town Hospital Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 375.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af5b-7c13-a5f3-d2c4a2dbda90.webp?v=1782954209",
    "url": "https://unlistedzone.com/shares/down-town-hospital-limited-unlisted-shares"
@@ -492,8 +582,8 @@
   {
    "slug": "e-trav-tech-share-price-buy-sell-online",
    "name": "E Trav Tech Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Technology",
+   "price": 102.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b00b-7d34-ba02-bcead8445119.webp?v=1782954310",
    "url": "https://unlistedzone.com/shares/e-trav-tech-share-price-buy-sell-online"
@@ -501,26 +591,44 @@
   {
    "slug": "east-india-pharmaceutical-works-limited",
    "name": "East India Pharmaceutical Works Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 79.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af93-7706-9db1-1190f3aebcf6.webp?v=1782954235",
    "url": "https://unlistedzone.com/shares/east-india-pharmaceutical-works-limited"
   },
   {
+   "slug": "eastern-investment-limited",
+   "name": "Eastern Investment Limited",
+   "sector": "Investment & Asset Management",
+   "price": 2999.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/eastern-investment-limited"
+  },
+  {
    "slug": "eaton-fluid-power-limited-unlisted-shares",
    "name": "Eaton Fluid Power Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Diversified",
+   "price": 550.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af83-7ece-998e-048cd754c24e.webp?v=1782954226",
    "url": "https://unlistedzone.com/shares/eaton-fluid-power-limited-unlisted-shares"
   },
   {
+   "slug": "ecopmin-technologies-private-limited",
+   "name": "Ecopmin Technologies Private Limited",
+   "sector": "Technology",
+   "price": 0.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/ecopmin-technologies-private-limited"
+  },
+  {
    "slug": "ecosure-share-price-buy-sell-online",
    "name": "Ecosure Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Diversified",
+   "price": 30.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff0-7b3f-bd0c-e47f3833c038.webp?v=1782954296",
    "url": "https://unlistedzone.com/shares/ecosure-share-price-buy-sell-online"
@@ -528,8 +636,8 @@
   {
    "slug": "eiffil-water-infra-share-price-buy-sell-online",
    "name": "Eiffil Water Infra Private Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Construction & Infrastructure",
+   "price": 268.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b003-73a3-964d-6253512d858e.webp?v=1782954305",
    "url": "https://unlistedzone.com/shares/eiffil-water-infra-share-price-buy-sell-online"
@@ -537,8 +645,8 @@
   {
    "slug": "ekkaa-electronics-india-share-price-buy-sell-online",
    "name": "Ekkaa Electronics (India) Ltd.",
-   "sector": "",
-   "price": null,
+   "sector": "Electronics",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b014-752f-a25c-35b1167d34fc.webp?v=1782954311",
    "url": "https://unlistedzone.com/shares/ekkaa-electronics-india-share-price-buy-sell-online"
@@ -546,8 +654,8 @@
   {
    "slug": "buy-sell-share-price-electrosteel-steels-limited-unlisted-shares",
    "name": "Electrosteel Steels Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Metals & Mining",
+   "price": 32.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af57-7ca3-9c50-acd47c47157a.webp?v=1782954206",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-electrosteel-steels-limited-unlisted-shares"
@@ -555,8 +663,8 @@
   {
    "slug": "elofic-industries-limited-share-price-buy-sell-unlisted-shares-of-elofic-industries-limited",
    "name": "Elofic Industries Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Automotive",
+   "price": 3150.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af5c-7f52-8964-8c4975f3536d.webp?v=1782954209",
    "url": "https://unlistedzone.com/shares/elofic-industries-limited-share-price-buy-sell-unlisted-shares-of-elofic-industries-limited"
@@ -564,17 +672,26 @@
   {
    "slug": "empire-spices-and-foods-limited-unlisted-shares",
    "name": "Empire Spices and Foods Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Diversified",
+   "price": 550.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af5d-753d-ab6d-ecb0cd4c8b41.webp?v=1782954209",
    "url": "https://unlistedzone.com/shares/empire-spices-and-foods-limited-unlisted-shares"
   },
   {
+   "slug": "recyclekro",
+   "name": "Evergreen Recyclekaro (India) Limited",
+   "sector": "Consumer Goods & Services",
+   "price": 1175000.0,
+   "status": "Not available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/recyclekro"
+  },
+  {
    "slug": "buy-sell-share-price-fincare-business-services-unlisted-shares",
    "name": "Fincare Business Finance Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Banking",
+   "price": 114.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afac-7146-8547-d7d5fdb26f58.webp?v=1782954238",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-fincare-business-services-unlisted-shares"
@@ -582,8 +699,8 @@
   {
    "slug": "buy-sell-latest-price-fincare-small-finance-bank-unlisted-shares",
    "name": "Fincare Small Finance Bank Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Banking",
+   "price": 260.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afb3-750f-83ed-57349a53eac6.webp?v=1782954238",
    "url": "https://unlistedzone.com/shares/buy-sell-latest-price-fincare-small-finance-bank-unlisted-shares"
@@ -591,8 +708,8 @@
   {
    "slug": "buy-sell-share-price-fino-paytech-limited-unlisted-shares",
    "name": "Fino Paytech Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Fintech",
+   "price": 64.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af42-774f-86bf-9e81c490ea48.webp?v=1782954191",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-fino-paytech-limited-unlisted-shares"
@@ -600,8 +717,8 @@
   {
    "slug": "fns-international-share-price-buy-sell-online",
    "name": "FNS International Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 68.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff9-7eb7-adbf-1ab5c50bc160.webp?v=1782954303",
    "url": "https://unlistedzone.com/shares/fns-international-share-price-buy-sell-online"
@@ -609,8 +726,8 @@
   {
    "slug": "buy-sell-share-price-frick-india-limited-unlisted-shares",
    "name": "Frick India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 1825.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af60-7155-bf74-d85564e82595.webp?v=1782954209",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-frick-india-limited-unlisted-shares"
@@ -618,17 +735,26 @@
   {
    "slug": "fusion-techstack-limited-formerly-known-as-icex-share-price-buy-sell-online",
    "name": "Fusion Techstack Limited (Formerly known as Indian Commodity Exchange Limited)",
-   "sector": "",
-   "price": null,
+   "sector": "Financial Services",
+   "price": 4.5,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af66-7bfe-8fc0-a67c7c434ae3.webp?v=1782954211",
    "url": "https://unlistedzone.com/shares/fusion-techstack-limited-formerly-known-as-icex-share-price-buy-sell-online"
   },
   {
+   "slug": "galaxeye-space-solutions-private-limited",
+   "name": "Galaxeye Space Solutions Limited Private Limited",
+   "sector": "Aviation",
+   "price": 425000.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/galaxeye-space-solutions-private-limited"
+  },
+  {
    "slug": "gamma-rotors-share-price-buy-sell-online",
    "name": "Gamma Rotors Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Defence",
+   "price": 125.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b026-74ac-b3ee-f0f431f1451d.webp?v=1782954321",
    "url": "https://unlistedzone.com/shares/gamma-rotors-share-price-buy-sell-online"
@@ -636,8 +762,8 @@
   {
    "slug": "garuda-aerospace-share-price-buy-sell-online",
    "name": "Garuda Aerospace Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Defence",
+   "price": 418.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b01e-754a-a33d-25e28e4bb9c5.webp?v=1782954316",
    "url": "https://unlistedzone.com/shares/garuda-aerospace-share-price-buy-sell-online"
@@ -645,8 +771,8 @@
   {
    "slug": "gfcl-ev-products-share-price-buy-sell-online",
    "name": "GFCL EV Products Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Automotive",
+   "price": 38.5,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b000-7b29-a38f-c54ad9118a98.webp?v=1782954305",
    "url": "https://unlistedzone.com/shares/gfcl-ev-products-share-price-buy-sell-online"
@@ -654,8 +780,8 @@
   {
    "slug": "gg-automotive-gears-limited-unlisted-shares",
    "name": "GG Automotive Gears Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Automotive",
+   "price": 42.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af60-7d2a-bf9f-735a664e7442.webp?v=1782954209",
    "url": "https://unlistedzone.com/shares/gg-automotive-gears-limited-unlisted-shares"
@@ -663,8 +789,8 @@
   {
    "slug": "gh2-solar-share-price-buy-sell-online",
    "name": "GH2 Solar Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 298.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b00d-71ba-abba-40e477cce00e.webp?v=1782954310",
    "url": "https://unlistedzone.com/shares/gh2-solar-share-price-buy-sell-online"
@@ -672,26 +798,44 @@
   {
    "slug": "gkn-driveline-india-limited-unlisted-shares",
    "name": "GKN Driveline India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Automotive",
+   "price": 1850.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af61-7328-b4fb-5ef3dd33b283.webp?v=1782954210",
    "url": "https://unlistedzone.com/shares/gkn-driveline-india-limited-unlisted-shares"
   },
   {
+   "slug": "gmr-air-cargo-and-aerospace-engineering-limited",
+   "name": "GMR Air Cargo and Aerospace Engineering Limited",
+   "sector": "Aviation",
+   "price": 0.0,
+   "status": "Not available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/gmr-air-cargo-and-aerospace-engineering-limited"
+  },
+  {
    "slug": "goa-shipyard-limited-unlisted-shares",
    "name": "Goa Shipyard Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Defence",
+   "price": 2675.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af58-77cd-bcee-0eec131ab886.webp?v=1782954206",
    "url": "https://unlistedzone.com/shares/goa-shipyard-limited-unlisted-shares"
   },
   {
+   "slug": "goldi-solar-limited",
+   "name": "Goldi Solar Limited",
+   "sector": "Energy & Power",
+   "price": 318.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/goldi-solar-limited"
+  },
+  {
    "slug": "goodluck-defence-and-aerospace-unlisted-share-price",
    "name": "Goodluck Defence And Aerospace Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Defence",
+   "price": 398.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afd3-74ce-b07b-a53207d7f9df.webp?v=1782954252",
    "url": "https://unlistedzone.com/shares/goodluck-defence-and-aerospace-unlisted-share-price"
@@ -699,8 +843,8 @@
   {
    "slug": "goodluck-green-energy-share-price-buy-sell-online",
    "name": "Goodluck Green Energy Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 134.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b008-77fd-9bda-4588f11481b1.webp?v=1782954309",
    "url": "https://unlistedzone.com/shares/goodluck-green-energy-share-price-buy-sell-online"
@@ -708,8 +852,8 @@
   {
    "slug": "graand-prix-luxury-elevators-limited-unlisted-shares",
    "name": "Graand Prix Luxury Elevators Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 46.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afd9-757b-bc77-15c8397e5060.webp?v=1782954267",
    "url": "https://unlistedzone.com/shares/graand-prix-luxury-elevators-limited-unlisted-shares"
@@ -717,17 +861,26 @@
   {
    "slug": "greenzo-energy-india-limited-unlisted-shares",
    "name": "Greenzo Energy India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Energy & Power",
+   "price": 625.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe2-765b-a6f4-71efea1b2ea9.webp?v=1782954279",
    "url": "https://unlistedzone.com/shares/greenzo-energy-india-limited-unlisted-shares"
   },
   {
+   "slug": "gujarat-nre-coke-limited-unlisted-shares",
+   "name": "Gujarat NRE Coke Limited Unlisted Shares",
+   "sector": "Metals & Mining",
+   "price": 0.5,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/gujarat-nre-coke-limited-unlisted-shares"
+  },
+  {
    "slug": "gynofem-healthcare-unlisted-shares-price",
    "name": "Gynofem Healthcare Unlisted Shares Price",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 64.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afc9-7e3f-8b71-cc53c905453b.webp?v=1782954251",
    "url": "https://unlistedzone.com/shares/gynofem-healthcare-unlisted-shares-price"
@@ -735,8 +888,8 @@
   {
    "slug": "hcin-networks-private-limited",
    "name": "HCIN Networks Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Telecom",
+   "price": 175.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afdf-70b6-8a3c-388a9f0887cc.webp?v=1782954277",
    "url": "https://unlistedzone.com/shares/hcin-networks-private-limited"
@@ -744,8 +897,8 @@
   {
    "slug": "hdfc-ergo-general-insurance-limited-unlisted-shares",
    "name": "HDFC Ergo General Insurance Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Insurance",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af59-7841-9ebc-e262ba627182.webp?v=1782954206",
    "url": "https://unlistedzone.com/shares/hdfc-ergo-general-insurance-limited-unlisted-shares"
@@ -753,8 +906,8 @@
   {
    "slug": "hdfc-securities-limited-share-price-buy-sell-hdfc-securities-unlisted-shares",
    "name": "HDFC Securities Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Capital Markets",
+   "price": 8400.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af41-7ab3-8f18-062c33f62d47.webp?v=1782954189",
    "url": "https://unlistedzone.com/shares/hdfc-securities-limited-share-price-buy-sell-hdfc-securities-unlisted-shares"
@@ -762,8 +915,8 @@
   {
    "slug": "hella-india-lighting-share-price-buy-sell",
    "name": "Hella India Lighting Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Electronics",
+   "price": 925.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afb9-7a7a-b379-e614b5cc6dbb.webp?v=1782954245",
    "url": "https://unlistedzone.com/shares/hella-india-lighting-share-price-buy-sell"
@@ -771,8 +924,8 @@
   {
    "slug": "hella-infra-market-share-price-buy-sell-online",
    "name": "Hella Infra Market Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Construction & Infrastructure",
+   "price": 92500.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b002-7c49-ba73-2cbef187a94a.webp?v=1782954305",
    "url": "https://unlistedzone.com/shares/hella-infra-market-share-price-buy-sell-online"
@@ -780,17 +933,26 @@
   {
    "slug": "hero-fincorp-limited-share-price-buy-sell-unlisted-shares-of-hero-fincorp",
    "name": "Hero Fincorp Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "NBFC",
+   "price": 935.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af59-730e-a218-b217cfb2e125.webp?v=1782954206",
    "url": "https://unlistedzone.com/shares/hero-fincorp-limited-share-price-buy-sell-unlisted-shares-of-hero-fincorp"
   },
   {
+   "slug": "hetero-healthcare-limited",
+   "name": "Hetero Healthcare Limited",
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 0.0,
+   "status": "Not available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/hetero-healthcare-limited"
+  },
+  {
    "slug": "hicks-thermometers-india-limited-unlisted-shares",
    "name": "Hicks Thermometers India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 1650.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af63-7e68-9e8e-67257bc71880.webp?v=1782954210",
    "url": "https://unlistedzone.com/shares/hicks-thermometers-india-limited-unlisted-shares"
@@ -798,8 +960,8 @@
   {
    "slug": "himalayan-heli-services",
    "name": "Himalayan Heli Services",
-   "sector": "",
-   "price": null,
+   "sector": "Aviation",
+   "price": 175.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff1-7383-8ac7-4e6cf6fe7509.webp?v=1782954297",
    "url": "https://unlistedzone.com/shares/himalayan-heli-services"
@@ -807,8 +969,8 @@
   {
    "slug": "hindon-mercantile-share-price-buy-sell-online",
    "name": "Hindon Mercantile Limited",
-   "sector": "",
-   "price": null,
+   "sector": "NBFC",
+   "price": 765.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b00a-7450-9a0c-d9d46268f5bc.webp?v=1782954309",
    "url": "https://unlistedzone.com/shares/hindon-mercantile-share-price-buy-sell-online"
@@ -816,8 +978,8 @@
   {
    "slug": "hinduja-leyland-finance-share-price-buy-sell-online",
    "name": "Hinduja Leyland Finance Limited",
-   "sector": "",
-   "price": null,
+   "sector": "NBFC",
+   "price": 224.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff7-7880-9a1a-aa95f75a9797.webp?v=1782954302",
    "url": "https://unlistedzone.com/shares/hinduja-leyland-finance-share-price-buy-sell-online"
@@ -825,8 +987,8 @@
   {
    "slug": "hindustan-power-exchange-hpx-india-share-price-buy-sell-online",
    "name": "Hindustan Power Exchange Limited (HPX India)",
-   "sector": "",
-   "price": null,
+   "sector": "Energy & Power",
+   "price": 22.75,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b012-7cdb-9ffb-35d877eaf6f0.webp?v=1782954311",
    "url": "https://unlistedzone.com/shares/hindustan-power-exchange-hpx-india-share-price-buy-sell-online"
@@ -834,8 +996,8 @@
   {
    "slug": "buy-sell-share-price-hindustan-times-limited-unlisted-shares",
    "name": "Hindustan Times Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Diversified",
+   "price": 950.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af64-7b35-83e1-edc45708ad45.webp?v=1782954210",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-hindustan-times-limited-unlisted-shares"
@@ -843,8 +1005,8 @@
   {
    "slug": "hindusthan-engineering-industries-limited-unlisted-shares",
    "name": "Hindusthan Engineering & Industries Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Railways",
+   "price": 875.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af85-7918-8077-d736b6511707.webp?v=1782954227",
    "url": "https://unlistedzone.com/shares/hindusthan-engineering-industries-limited-unlisted-shares"
@@ -852,8 +1014,8 @@
   {
    "slug": "hira-ferro-alloys-unlisted-shares",
    "name": "Hira Ferro Alloys Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Energy & Power",
+   "price": 168.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afb1-7eaf-ba4f-6817a273fa0b.webp?v=1782954238",
    "url": "https://unlistedzone.com/shares/hira-ferro-alloys-unlisted-shares"
@@ -861,8 +1023,8 @@
   {
    "slug": "honeywell-electrical-devices-and-systems-india-unlisted-shares",
    "name": "Honeywell Electrical Devices and Systems India Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Capital Goods",
+   "price": 8500.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af65-7f93-924f-f91b5c5e5db7.webp?v=1782954211",
    "url": "https://unlistedzone.com/shares/honeywell-electrical-devices-and-systems-india-unlisted-shares"
@@ -870,8 +1032,8 @@
   {
    "slug": "house-of-kieraya-furlenco-share-price-buy-sell-online",
    "name": "House of Kieraya Limited (Furlenco)",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 385.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b00e-7805-85a5-ef3b02165fd6.webp?v=1782954310",
    "url": "https://unlistedzone.com/shares/house-of-kieraya-furlenco-share-price-buy-sell-online"
@@ -879,8 +1041,8 @@
   {
    "slug": "buy-sell-share-price-hutti-gold-mines-company-limited-unlisted-shares",
    "name": "Hutti Gold Mines Company Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Metals & Mining",
+   "price": 119838.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af66-761d-b7b3-079cf00ab423.webp?v=1782954211",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-hutti-gold-mines-company-limited-unlisted-shares"
@@ -888,8 +1050,8 @@
   {
    "slug": "hvr-solar-share-price-buy-sell-online",
    "name": "HVR Solar Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 318.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b024-7206-9d98-9fccb1b226f4.webp?v=1782954321",
    "url": "https://unlistedzone.com/shares/hvr-solar-share-price-buy-sell-online"
@@ -897,8 +1059,8 @@
   {
    "slug": "icl-fincorp-limited-unlisted-shares",
    "name": "ICL Fincorp Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "NBFC",
+   "price": 23.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af67-72b0-a82f-70db5be61b14.webp?v=1782954211",
    "url": "https://unlistedzone.com/shares/icl-fincorp-limited-unlisted-shares"
@@ -906,8 +1068,8 @@
   {
    "slug": "igrel-renewables-limited",
    "name": "IGREL Renewables Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b000-7519-b43b-8c030fc606ae.webp?v=1783471782",
    "url": "https://unlistedzone.com/shares/igrel-renewables-limited"
@@ -915,8 +1077,8 @@
   {
    "slug": "ikf-finance-share-price-buy-sell-online",
    "name": "IKF Finance Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "NBFC",
+   "price": 238.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af95-70ba-b8e8-ec02359f0770.webp?v=1782954236",
    "url": "https://unlistedzone.com/shares/ikf-finance-share-price-buy-sell-online"
@@ -924,17 +1086,26 @@
   {
    "slug": "imperative-ventures-share-price-buy-sell-online",
    "name": "Imperative Business Ventures Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Diversified",
+   "price": 140.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff6-7b2a-ae29-5923fb4d7c58.webp?v=1782954301",
    "url": "https://unlistedzone.com/shares/imperative-ventures-share-price-buy-sell-online"
   },
   {
+   "slug": "incred-capital-financial-services-limited",
+   "name": "Incred Capital Financial Services Limited",
+   "sector": "Financial Services",
+   "price": 485.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/incred-capital-financial-services-limited"
+  },
+  {
    "slug": "india-carbon-limited-share-price-buy-sell-unlisted-shares-of-india-carbon",
    "name": "India Carbon Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Chemicals",
+   "price": 825.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af67-7898-b51e-64ffc69727ae.webp?v=1782954212",
    "url": "https://unlistedzone.com/shares/india-carbon-limited-share-price-buy-sell-unlisted-shares-of-india-carbon"
@@ -942,17 +1113,26 @@
   {
    "slug": "india-exposition-mart-ltd-unlisted-share",
    "name": "India Exposition Mart Ltd Unlisted Share",
-   "sector": "",
-   "price": null,
+   "sector": "Real Estate",
+   "price": 138.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afc3-76a2-958d-55007baae569.webp?v=1782954247",
    "url": "https://unlistedzone.com/shares/india-exposition-mart-ltd-unlisted-share"
   },
   {
+   "slug": "india-gold-metaverse-private-limited",
+   "name": "India Gold Metaverse Limited",
+   "sector": "Gems & Jewellery",
+   "price": 25.5,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/india-gold-metaverse-private-limited"
+  },
+  {
    "slug": "indian-gas-exchange-share-price-buy-sell-online",
    "name": "Indian Gas Exchange Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Capital Markets",
+   "price": 475.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b01f-7374-9104-ad39bcfa04c8.webp?v=1782954316",
    "url": "https://unlistedzone.com/shares/indian-gas-exchange-share-price-buy-sell-online"
@@ -960,8 +1140,8 @@
   {
    "slug": "indian-potash-limited-unlisted-share-buy-sell-share-price",
    "name": "Indian Potash Limited Unlisted Share",
-   "sector": "",
-   "price": null,
+   "sector": "Agriculture & Agro-Chemicals",
+   "price": 2795.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af57-752b-b43c-2c8ee75da03e.webp?v=1782954206",
    "url": "https://unlistedzone.com/shares/indian-potash-limited-unlisted-share-buy-sell-share-price"
@@ -969,8 +1149,8 @@
   {
    "slug": "share-price-indofil-industries-limited-buy-sell-unlisted-shares",
    "name": "Indofil Industries Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Agriculture & Agro-Chemicals",
+   "price": 1725.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af56-7527-bb65-2001f4cc8341.webp?v=1782954205",
    "url": "https://unlistedzone.com/shares/share-price-indofil-industries-limited-buy-sell-unlisted-shares"
@@ -978,17 +1158,26 @@
   {
    "slug": "reliance-general-insurance-unlisted-shares-buy-sell-online",
    "name": "IndusInd General Insurance ( Formerly Reliance General Insurance )",
-   "sector": "",
-   "price": null,
+   "sector": "Insurance",
+   "price": 550.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe8-7997-8f8f-980ef8da0306.webp?v=1782954284",
    "url": "https://unlistedzone.com/shares/reliance-general-insurance-unlisted-shares-buy-sell-online"
   },
   {
+   "slug": "infobay-ai-limited",
+   "name": "Infobay Ai Limited",
+   "sector": "AI training-data and data services",
+   "price": 398000.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/infobay-ai-limited"
+  },
+  {
    "slug": "buy-sell-share-price-inkel-limited-unlisted-shares",
    "name": "Inkel Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Construction & Infrastructure",
+   "price": 21.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af68-7567-8fcb-ba5caf317c6d.webp?v=1782954212",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-inkel-limited-unlisted-shares"
@@ -996,17 +1185,26 @@
   {
    "slug": "innov8-workspaces-india-share-price-buy-sell-online",
    "name": "Innov8 Workspaces India Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Real Estate",
+   "price": 56.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b009-762f-ad26-cd792d343f98.webp?v=1782954309",
    "url": "https://unlistedzone.com/shares/innov8-workspaces-india-share-price-buy-sell-online"
   },
   {
+   "slug": "inox-air-products-limited",
+   "name": "Inox Air Products Limited",
+   "sector": "Manufacturing & Engineering",
+   "price": 0.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/inox-air-products-limited"
+  },
+  {
    "slug": "inox-clean-energy-limited",
    "name": "Inox Clean Energy Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 760.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b00a-7db4-95f0-a774a237629b.webp?v=1782954309",
    "url": "https://unlistedzone.com/shares/inox-clean-energy-limited"
@@ -1014,17 +1212,26 @@
   {
    "slug": "inox-leasing-and-finance-limited-unlisted-shares",
    "name": "Inox Leasing and Finance Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "NBFC",
+   "price": 22250.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af68-7ad8-9754-f648144c37f5.webp?v=1782954212",
    "url": "https://unlistedzone.com/shares/inox-leasing-and-finance-limited-unlisted-shares"
   },
   {
+   "slug": "inox-neo-energies-limited",
+   "name": "Inox Neo Energies Limited",
+   "sector": "Energy & Power",
+   "price": 2450.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/inox-neo-energies-limited"
+  },
+  {
    "slug": "inox-renewable-solutions-share-price-buy-sell-online",
    "name": "Inox Renewable Solutions Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 575.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b011-76ce-be7e-38001a19afb2.webp?v=1782954311",
    "url": "https://unlistedzone.com/shares/inox-renewable-solutions-share-price-buy-sell-online"
@@ -1032,8 +1239,8 @@
   {
    "slug": "insolare-energy-share-price-buy-sell-online",
    "name": "Insolare Energy Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 138.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff8-7bca-b8b4-d5597f756a62.webp?v=1782954302",
    "url": "https://unlistedzone.com/shares/insolare-energy-share-price-buy-sell-online"
@@ -1041,17 +1248,35 @@
   {
    "slug": "interno-fusion-unlisted-share",
    "name": "Interno Fusion Unlisted Share",
-   "sector": "",
-   "price": null,
+   "sector": "Telecom",
+   "price": 88.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afea-76d0-9689-4ae7d05b7986.webp?v=1782954288",
    "url": "https://unlistedzone.com/shares/interno-fusion-unlisted-share"
   },
   {
+   "slug": "invade-agro-limited",
+   "name": "Invade Agro Limited",
+   "sector": "Agriculture & Agro-Chemicals",
+   "price": 82.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/invade-agro-limited"
+  },
+  {
+   "slug": "invade-mill-limited",
+   "name": "Invade Mill Limited",
+   "sector": "Agriculture & Agro-Chemicals",
+   "price": 36.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/invade-mill-limited"
+  },
+  {
    "slug": "jai-mata-engineering-share-price-buy-sell-online",
    "name": "Jai Mata Engineering Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 218.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b01d-78b3-b501-91e6b648e4af.webp?v=1782954316",
    "url": "https://unlistedzone.com/shares/jai-mata-engineering-share-price-buy-sell-online"
@@ -1059,8 +1284,8 @@
   {
    "slug": "jainam-broking-share-price-buy-sell-online",
    "name": "Jainam Broking Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Capital Markets",
+   "price": 208.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b028-7dd7-bc40-8cdd22709ec6.webp?v=1782954322",
    "url": "https://unlistedzone.com/shares/jainam-broking-share-price-buy-sell-online"
@@ -1068,8 +1293,8 @@
   {
    "slug": "jasmino-corporation-share-price-buy-sell-online",
    "name": "Jasmino Corporation Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 318.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b01a-7408-99ba-37b9ee8982a3.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/jasmino-corporation-share-price-buy-sell-online"
@@ -1077,8 +1302,8 @@
   {
    "slug": "jsr-dynamics-share-price-buy-sell-online",
    "name": "JSR Dynamics Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Defence",
+   "price": 11750.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b004-715e-9ce2-39868f4cf58d.webp?v=1782954306",
    "url": "https://unlistedzone.com/shares/jsr-dynamics-share-price-buy-sell-online"
@@ -1086,8 +1311,8 @@
   {
    "slug": "jupiter-international-share-price-buy-sell-online",
    "name": "Jupiter International Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 232.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b016-717d-bcbc-e49b396e7db9.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/jupiter-international-share-price-buy-sell-online"
@@ -1095,8 +1320,8 @@
   {
    "slug": "kanara-consumer-products-formerly-known-as-kurl-on-limited-unlisted-shares",
    "name": "Kanara Consumer Products ( Formerly Known As Kurl-on Limited) Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 875.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af6a-7e9b-b52d-10c5efa564e1.webp?v=1782954212",
    "url": "https://unlistedzone.com/shares/kanara-consumer-products-formerly-known-as-kurl-on-limited-unlisted-shares"
@@ -1104,8 +1329,8 @@
   {
    "slug": "kannur-international-airport-limited-unlisted-shares",
    "name": "Kannur International Airport Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Aviation",
+   "price": 134.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af6a-7109-bd89-8f57040cfec6.webp?v=1782954212",
    "url": "https://unlistedzone.com/shares/kannur-international-airport-limited-unlisted-shares"
@@ -1113,8 +1338,8 @@
   {
    "slug": "karigari-ventures-share-price-buy-sell-online",
    "name": "Karigari Ventures Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Hospitality & Tourism",
+   "price": 122.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b01a-7b6e-8474-3a0e396c3545.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/karigari-ventures-share-price-buy-sell-online"
@@ -1122,8 +1347,8 @@
   {
    "slug": "kevadiya-constructure-share-price-buy-sell-online",
    "name": "Kevadiya Constructure Limited (KCL)",
-   "sector": "",
-   "price": null,
+   "sector": "Construction & Infrastructure",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b019-7c84-87af-369365dcd44c.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/kevadiya-constructure-share-price-buy-sell-online"
@@ -1131,8 +1356,8 @@
   {
    "slug": "kineco-limited-unlisted-share",
    "name": "Kineco Limited Unlisted Share",
-   "sector": "",
-   "price": null,
+   "sector": "Defence",
+   "price": 3685.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-affe-7fe9-88d3-1adbfdbd5dd1.webp?v=1782954304",
    "url": "https://unlistedzone.com/shares/kineco-limited-unlisted-share"
@@ -1140,8 +1365,8 @@
   {
    "slug": "klm-axiva-finvest-unlisted-shares-price",
    "name": "KLM Axiva Finvest Unlisted Shares Price",
-   "sector": "",
-   "price": null,
+   "sector": "Financial Services",
+   "price": 16.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afd7-70e5-9df8-cf87c7943c33.webp?v=1782954258",
    "url": "https://unlistedzone.com/shares/klm-axiva-finvest-unlisted-shares-price"
@@ -1149,8 +1374,8 @@
   {
    "slug": "buy-sell-share-price-kurlon-enterprise-limited-unlisted-shares",
    "name": "KURLON Enterprise Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 450.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af6b-7624-99bb-5fe8c6250102.webp?v=1782954213",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-kurlon-enterprise-limited-unlisted-shares"
@@ -1158,8 +1383,8 @@
   {
    "slug": "lakeshore-hospital-unlisted-share-price",
    "name": "Lakeshore Hospital Unlisted Share Price",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 96.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afcf-7234-885c-0595d0a8c26c.webp?v=1782954251",
    "url": "https://unlistedzone.com/shares/lakeshore-hospital-unlisted-share-price"
@@ -1167,8 +1392,8 @@
   {
    "slug": "lava-international-limited-share-price-buy-sell-unlisted-shares-of-lava-international",
    "name": "LAVA International Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Technology",
+   "price": 44.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af6c-731e-a750-ef57b87ccca4.webp?v=1782954213",
    "url": "https://unlistedzone.com/shares/lava-international-limited-share-price-buy-sell-unlisted-shares-of-lava-international"
@@ -1176,8 +1401,8 @@
   {
    "slug": "livespace-interiors-pvt-ltd",
    "name": "Livespace Interiors Pvt Ltd",
-   "sector": "",
-   "price": null,
+   "sector": "Real Estate",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afef-7104-8866-f1074fc94f8a.webp?v=1782954294",
    "url": "https://unlistedzone.com/shares/livespace-interiors-pvt-ltd"
@@ -1185,8 +1410,8 @@
   {
    "slug": "machint-solutions-limited",
    "name": "Machint Solutions Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Technology",
+   "price": 78.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b015-798f-a3c9-6a5a0fa04ff5.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/machint-solutions-limited"
@@ -1194,8 +1419,8 @@
   {
    "slug": "madbow-ventures-unlisted-shares",
    "name": "Madbow Ventures Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Apparel & Textiles",
+   "price": 35.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afba-70b5-80e1-a19661ff2a58.webp?v=1782954245",
    "url": "https://unlistedzone.com/shares/madbow-ventures-unlisted-shares"
@@ -1203,8 +1428,8 @@
   {
    "slug": "madhur-iron-and-steel-shares-price-buy-sell-online",
    "name": "Madhur Iron and Steel (India)",
-   "sector": "",
-   "price": null,
+   "sector": "Metals & Mining",
+   "price": 148.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afea-7dc1-aec6-60b8654fd9b5.webp?v=1782954288",
    "url": "https://unlistedzone.com/shares/madhur-iron-and-steel-shares-price-buy-sell-online"
@@ -1212,8 +1437,8 @@
   {
    "slug": "buy-sell-maharaja-shree-umaid-mills-unlisted-shares-share-price",
    "name": "Maharaja Shree Umaid Mills Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Apparel & Textiles",
+   "price": 110.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af6d-70cc-bf6c-ba085c62b0d8.webp?v=1782954214",
    "url": "https://unlistedzone.com/shares/buy-sell-maharaja-shree-umaid-mills-unlisted-shares-share-price"
@@ -1221,17 +1446,26 @@
   {
    "slug": "buy-sell-share-price-maharashtra-knowledge-corporation-mkcl-limited-unlisted-shares",
    "name": "Maharashtra Knowledge Corporation (MKCL) Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Education",
+   "price": 435.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af6d-77d7-b4d8-f2548b6e9a29.webp?v=1782954214",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-maharashtra-knowledge-corporation-mkcl-limited-unlisted-shares"
   },
   {
+   "slug": "manipal-housing-finance-syndicate-limited",
+   "name": "Manipal Housing Finance Syndicate Limited",
+   "sector": "Housing Finance",
+   "price": 84.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/manipal-housing-finance-syndicate-limited"
+  },
+  {
    "slug": "buy-sell-market-simplified-unlisted-shares",
    "name": "Market Simplified Unlisted Shares Price",
-   "sector": "",
-   "price": null,
+   "sector": "Technology",
+   "price": 26.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afc9-761d-bda2-d5de7754f79e.webp?v=1782954250",
    "url": "https://unlistedzone.com/shares/buy-sell-market-simplified-unlisted-shares"
@@ -1239,8 +1473,8 @@
   {
    "slug": "martin-and-harris-laboratories-limited-unlisted-shares",
    "name": "Martin and Harris Laboratories Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 875.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af6e-78d7-8a45-963dbb83d3ce.webp?v=1782954214",
    "url": "https://unlistedzone.com/shares/martin-and-harris-laboratories-limited-unlisted-shares"
@@ -1248,8 +1482,8 @@
   {
    "slug": "matrix-gas-and-renewables-unlisted-shares",
    "name": "Matrix Gas And Renewables Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Energy & Power",
+   "price": 4.23,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe1-7efb-87d7-55fbbc5ce427.webp?v=1782954279",
    "url": "https://unlistedzone.com/shares/matrix-gas-and-renewables-unlisted-shares"
@@ -1257,8 +1491,8 @@
   {
    "slug": "maverick-simulation-solutions-share-price-buy-sell-online",
    "name": "Maverick Simulation Solutions Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 2725.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b017-7068-b6e6-0a30e71bae98.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/maverick-simulation-solutions-share-price-buy-sell-online"
@@ -1266,17 +1500,26 @@
   {
    "slug": "buy-sell-latest-price-maxvalue-credits-and-investments-unlisted-shares",
    "name": "Maxvalue Credits and Investments Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Diversified",
+   "price": 4.25,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afaa-7f6e-9a30-c07c35716ee1.webp?v=1782954238",
    "url": "https://unlistedzone.com/shares/buy-sell-latest-price-maxvalue-credits-and-investments-unlisted-shares"
   },
   {
+   "slug": "medreich-limited",
+   "name": "Medreich Limited",
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 0.0,
+   "status": "Not available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/medreich-limited"
+  },
+  {
    "slug": "merino-industries-limited-unlisted-shares",
    "name": "Merino Industries Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Building Materials",
+   "price": 2575.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af6f-70c5-8fa4-3bc89e7ae0fb.webp?v=1782954215",
    "url": "https://unlistedzone.com/shares/merino-industries-limited-unlisted-shares"
@@ -1284,8 +1527,8 @@
   {
    "slug": "msei-share-price-buy-sell-unlisted-shares-of-msei-metropolitan-stock-exchange",
    "name": "Metropolitan Stock Exchange (MSEI) Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Financial Services",
+   "price": 6.75,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af55-76fd-b9f8-36885e9aa171.webp?v=1782954205",
    "url": "https://unlistedzone.com/shares/msei-share-price-buy-sell-unlisted-shares-of-msei-metropolitan-stock-exchange"
@@ -1293,8 +1536,8 @@
   {
    "slug": "midland-microfin-limited-unlisted-shares",
    "name": "Midland Micro Finance Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Microfinance",
+   "price": 195.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af9b-740e-95c2-21d3b9310d53.webp?v=1782954236",
    "url": "https://unlistedzone.com/shares/midland-microfin-limited-unlisted-shares"
@@ -1302,8 +1545,8 @@
   {
    "slug": "mil-industries-limited-unlisted-shares",
    "name": "MIL Industries Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 279.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af9b-7b76-9626-2e39d7986243.webp?v=1782954236",
    "url": "https://unlistedzone.com/shares/mil-industries-limited-unlisted-shares"
@@ -1311,17 +1554,26 @@
   {
    "slug": "milton-cycle-industries-limited-unlisted-shares",
    "name": "Milton Cycle Industries Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 195.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af6f-76da-9215-ddd6bb124bed.webp?v=1782954215",
    "url": "https://unlistedzone.com/shares/milton-cycle-industries-limited-unlisted-shares"
   },
   {
+   "slug": "minosha-india-limited-unlisted-shares",
+   "name": "Minosha India Limited Unlisted Shares",
+   "sector": "Technology",
+   "price": 350.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/minosha-india-limited-unlisted-shares"
+  },
+  {
    "slug": "mohan-meakin-limited-share-price-buy-sell-mohan-meakin-unlisted-shares",
    "name": "Mohan Meakin Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 2185.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af41-74c5-ba6c-0be9e02ef5cc.webp?v=1782954188",
    "url": "https://unlistedzone.com/shares/mohan-meakin-limited-share-price-buy-sell-mohan-meakin-unlisted-shares"
@@ -1329,8 +1581,8 @@
   {
    "slug": "mohindra-fasteners-limited-unlisted-shares",
    "name": "Mohindra Fasteners Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 285.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afb5-73e9-a375-d2675dee59c5.webp?v=1782954244",
    "url": "https://unlistedzone.com/shares/mohindra-fasteners-limited-unlisted-shares"
@@ -1338,17 +1590,35 @@
   {
    "slug": "buy-sell-share-price-aspire-home-finance-corporation-unlisted-shares",
    "name": "Motilal Oswal Home Finance Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Housing Finance",
+   "price": 9.75,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af70-7db4-a3c5-69b1fbeaff6a.webp?v=1782954216",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-aspire-home-finance-corporation-unlisted-shares"
   },
   {
+   "slug": "mtandt-rentals-limited",
+   "name": "MTAndT Rentals Limited",
+   "sector": "Construction & Infrastructure",
+   "price": 528.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/mtandt-rentals-limited"
+  },
+  {
+   "slug": "muthoot-fincorp-limited",
+   "name": "Muthoot Fincorp Limited",
+   "sector": "Financial Services",
+   "price": 234.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/muthoot-fincorp-limited"
+  },
+  {
    "slug": "national-commodity-derivatives-exchange-ncdex-limited-unlisted-shares",
    "name": "National Commodity & Derivatives Exchange (NCDEX) Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Financial Services",
+   "price": 288.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afde-71c6-9105-2b4254e52047.webp?v=1782954276",
    "url": "https://unlistedzone.com/shares/national-commodity-derivatives-exchange-ncdex-limited-unlisted-shares"
@@ -1356,17 +1626,26 @@
   {
    "slug": "national-e-repository-share-price-buy-sell-online",
    "name": "National E-Repository Limited (NeRL)",
-   "sector": "",
-   "price": null,
+   "sector": "Capital Markets",
+   "price": 44.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-affc-7a9f-9e6e-528ab6b0bea4.webp?v=1782954304",
    "url": "https://unlistedzone.com/shares/national-e-repository-share-price-buy-sell-online"
   },
   {
+   "slug": "navitas-green-solutions-pvt-ltd",
+   "name": "Navitas Green Solutions Pvt Ltd.",
+   "sector": "Energy & Power",
+   "price": 0.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/navitas-green-solutions-pvt-ltd"
+  },
+  {
    "slug": "buy-sell-share-price-essar-oil-limited-unlisted-shares",
    "name": "Nayara Energy (Formerly Essar Oil) Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Energy & Power",
+   "price": 1075.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af42-7097-823d-e1bc39bbce90.webp?v=1782954191",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-essar-oil-limited-unlisted-shares"
@@ -1374,8 +1653,8 @@
   {
    "slug": "buy-sell-share-price-ncl-alltek-seccolor-limited-unlisted-shares",
    "name": "NCL Buildtek Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Building Materials",
+   "price": 138.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af3f-719f-9a70-caf32e2c765d.webp?v=1782954181",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-ncl-alltek-seccolor-limited-unlisted-shares"
@@ -1383,26 +1662,53 @@
   {
    "slug": "ncl-holdings-unlisted-share",
    "name": "NCL Holdings Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Building Materials",
+   "price": 138.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af72-7338-a10d-5e2e91ec642d.webp?v=1782954218",
    "url": "https://unlistedzone.com/shares/ncl-holdings-unlisted-share"
   },
   {
+   "slug": "neogeoinfo-technologies-ltd",
+   "name": "NeoGeoInfo Technologies Ltd",
+   "sector": "IT and engineering services",
+   "price": 575.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/neogeoinfo-technologies-ltd"
+  },
+  {
    "slug": "nidec-india-precision-tools-ltdformerly-mitsubishi-heavy-industries-unlisted-shares",
    "name": "Nidec India Precision Tools Ltd.(Formerly Mitsubishi Heavy Industries) Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af6f-7d1c-9d3b-2d419bdf8871.webp?v=1782954215",
    "url": "https://unlistedzone.com/shares/nidec-india-precision-tools-ltdformerly-mitsubishi-heavy-industries-unlisted-shares"
   },
   {
+   "slug": "nilliampathy-tea-produce-company-limites-unlisted-shares",
+   "name": "Nilliampathy Tea & Produce Company Limites Unlisted Shares",
+   "sector": "Agriculture & Agro-Chemicals",
+   "price": 549.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/nilliampathy-tea-produce-company-limites-unlisted-shares"
+  },
+  {
+   "slug": "omega-seiki-private-limited",
+   "name": "Omega Seiki Limited",
+   "sector": "Manufacturing & Engineering",
+   "price": 3000.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/omega-seiki-private-limited"
+  },
+  {
    "slug": "onix-renewable-unlisted-shares-buy-sell-online",
    "name": "Onix Renewable Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 42.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe9-788f-8b01-2759d950ed91.webp?v=1782954287",
    "url": "https://unlistedzone.com/shares/onix-renewable-unlisted-shares-buy-sell-online"
@@ -1410,8 +1716,8 @@
   {
    "slug": "orbis-financial-corporation-unlisted-shares",
    "name": "Orbis Financials Corporation Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Capital Markets",
+   "price": 318.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afb4-71d2-a554-ee96d766daeb.webp?v=1782954241",
    "url": "https://unlistedzone.com/shares/orbis-financial-corporation-unlisted-shares"
@@ -1419,8 +1725,8 @@
   {
    "slug": "buy-sell-share-price-otis-elevator-india-limited-unlisted-shares",
    "name": "Otis Elevator (India) Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 3850.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af72-7a04-8ee1-a24670983d0a.webp?v=1782954218",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-otis-elevator-india-limited-unlisted-shares"
@@ -1428,8 +1734,8 @@
   {
    "slug": "parag-parikh-financial-advisory-services-share-price-buy-sell-online",
    "name": "Parag Parikh Financial Advisory Services Ltd. (PPFAS)",
-   "sector": "",
-   "price": null,
+   "sector": "Financial Services",
+   "price": 18250.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-affd-7a60-a53b-26ce9342c264.webp?v=1782954304",
    "url": "https://unlistedzone.com/shares/parag-parikh-financial-advisory-services-share-price-buy-sell-online"
@@ -1437,8 +1743,8 @@
   {
    "slug": "parry-agro-industries-limited-unlisted-shares",
    "name": "Parry Agro Industries Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Agriculture & Agro-Chemicals",
+   "price": 1200.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af72-7ffc-b492-b314075fd7c6.webp?v=1782954218",
    "url": "https://unlistedzone.com/shares/parry-agro-industries-limited-unlisted-shares"
@@ -1446,8 +1752,8 @@
   {
    "slug": "pashupati-polytex-share-price-buy-sell-online",
    "name": "Pashupati Polytex Private Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Chemicals",
+   "price": 298.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b013-7e31-8f7d-956d2c6f9587.webp?v=1782954311",
    "url": "https://unlistedzone.com/shares/pashupati-polytex-share-price-buy-sell-online"
@@ -1455,8 +1761,8 @@
   {
    "slug": "paymate-india-unlisted-shares-price",
    "name": "Paymate India Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Fintech",
+   "price": 445.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afcd-73a3-a168-f7d6ff739242.webp?v=1782954251",
    "url": "https://unlistedzone.com/shares/paymate-india-unlisted-shares-price"
@@ -1464,8 +1770,8 @@
   {
    "slug": "pharmeasy-share-price-buy-sell-online",
    "name": "PharmEasy Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 6.6,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afb2-7e2a-b0aa-690b35f2ce45.webp?v=1782954238",
    "url": "https://unlistedzone.com/shares/pharmeasy-share-price-buy-sell-online"
@@ -1473,8 +1779,8 @@
   {
    "slug": "buy-sell-share-price-philips-india-limited-unlisted-shares",
    "name": "Philips India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 1050.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af73-7bc7-9983-d111a63620bd.webp?v=1782954219",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-philips-india-limited-unlisted-shares"
@@ -1482,8 +1788,8 @@
   {
    "slug": "phonepe-limited-share-price-buy-sell-online",
    "name": "PhonePe Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Fintech",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b020-7d4f-a3cf-7ddcc7ccab43.webp?v=1782954318",
    "url": "https://unlistedzone.com/shares/phonepe-limited-share-price-buy-sell-online"
@@ -1491,8 +1797,8 @@
   {
    "slug": "pnb-finance-industries-share-price-buy-sell-online",
    "name": "PNB Finance & Industries Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Investment & Asset Management",
+   "price": 8800.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af74-71ee-9f84-a9e5e8368b1f.webp?v=1782954219",
    "url": "https://unlistedzone.com/shares/pnb-finance-industries-share-price-buy-sell-online"
@@ -1500,8 +1806,8 @@
   {
    "slug": "pnb-metlife-insurance-unlisted-shares",
    "name": "PNB MetLife Insurance Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Insurance",
+   "price": 100.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af9e-729b-80e1-87fe6c81ba17.webp?v=1782954236",
    "url": "https://unlistedzone.com/shares/pnb-metlife-insurance-unlisted-shares"
@@ -1509,8 +1815,8 @@
   {
    "slug": "polymatech-unlisted-shares",
    "name": "Polymatech Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Semiconductors",
+   "price": 36.5,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afcc-7c55-b1fd-9a2c04cc032f.webp?v=1782954251",
    "url": "https://unlistedzone.com/shares/polymatech-unlisted-shares"
@@ -1518,17 +1824,62 @@
   {
    "slug": "power-exchange-india-pxil-share-price-buy-sell-online",
    "name": "Power Exchange India Limited (PXIL)",
-   "sector": "",
-   "price": null,
+   "sector": "Financial Services",
+   "price": 505.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afed-7682-9d86-4e206b15fd29.webp?v=1782954292",
    "url": "https://unlistedzone.com/shares/power-exchange-india-pxil-share-price-buy-sell-online"
   },
   {
+   "slug": "prabhudas-lilladher-advisory-services-limited",
+   "name": "Prabhudas Lilladher Advisory Services Limited",
+   "sector": "Financial Services",
+   "price": 365.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/prabhudas-lilladher-advisory-services-limited"
+  },
+  {
+   "slug": "premier-cryogenics-limited-unlisted-shares",
+   "name": "Premier Cryogenics Limited Unlisted Shares",
+   "sector": "Chemicals",
+   "price": 323.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/premier-cryogenics-limited-unlisted-shares"
+  },
+  {
+   "slug": "prisma-global-limited-prism-ai",
+   "name": "Prisma Global Limited",
+   "sector": "Technology",
+   "price": 8250.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/prisma-global-limited-prism-ai"
+  },
+  {
+   "slug": "proconnect-supply-chain-solutions-limited",
+   "name": "ProConnect Supply Chain Solutions Limited",
+   "sector": "Logistics",
+   "price": 0.0,
+   "status": "Not available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/proconnect-supply-chain-solutions-limited"
+  },
+  {
+   "slug": "qunu-labs-private-limited",
+   "name": "QuNu Labs Private Limited",
+   "sector": "Cybersecurity",
+   "price": 0.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/qunu-labs-private-limited"
+  },
+  {
    "slug": "raft-motors-share-price-buy-sell-online",
    "name": "Raft Motors Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Automotive",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b014-7cab-ba59-0c2e72531463.webp?v=1782954312",
    "url": "https://unlistedzone.com/shares/raft-motors-share-price-buy-sell-online"
@@ -1536,8 +1887,8 @@
   {
    "slug": "buy-sell-share-price-ramaraju-surgical-cotton-mills-limited-unlisted-shares",
    "name": "Ramaraju Surgical Cotton Mills Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Agriculture & Agro-Chemicals",
+   "price": 275.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af75-76c4-8e18-e4436ab87ee9.webp?v=1782954219",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-ramaraju-surgical-cotton-mills-limited-unlisted-shares"
@@ -1545,8 +1896,8 @@
   {
    "slug": "rathi-industries-limited",
    "name": "Rathi Industries Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Metals & Mining",
+   "price": 62.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe9-7f59-aa9f-428ac489953d.webp?v=1782954288",
    "url": "https://unlistedzone.com/shares/rathi-industries-limited"
@@ -1554,17 +1905,26 @@
   {
    "slug": "raviraj-process-control-share-price-buy-sell-online",
    "name": "Raviraj Process Control Ltd",
-   "sector": "",
-   "price": null,
+   "sector": "Printing & Stationery",
+   "price": 72.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe1-77fb-b8fb-c7c1f6f5c149.webp?v=1782954279",
    "url": "https://unlistedzone.com/shares/raviraj-process-control-share-price-buy-sell-online"
   },
   {
+   "slug": "raydean-enterprises-limited",
+   "name": "Raydean Enterprises Limited",
+   "sector": "Energy & Power",
+   "price": 1350.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/raydean-enterprises-limited"
+  },
+  {
    "slug": "razorpay-software-share-price-buy-sell-online",
    "name": "Razorpay Software Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Fintech",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af3f-7a70-9696-5fb8c96e6b6b.webp?v=1782954181",
    "url": "https://unlistedzone.com/shares/razorpay-software-share-price-buy-sell-online"
@@ -1572,8 +1932,8 @@
   {
    "slug": "rdc-concrete-share-price-buy-sell-online",
    "name": "RDC Concrete (India) Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Building Materials",
+   "price": 183.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff5-7ebc-bf7e-247e880ca9b8.webp?v=1782954300",
    "url": "https://unlistedzone.com/shares/rdc-concrete-share-price-buy-sell-online"
@@ -1581,8 +1941,8 @@
   {
    "slug": "renfra-energy-india-share-price-buy-sell-online",
    "name": "Renfra Energy India Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 112.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b011-7d00-9842-dd37d74caf41.webp?v=1782954311",
    "url": "https://unlistedzone.com/shares/renfra-energy-india-share-price-buy-sell-online"
@@ -1590,8 +1950,8 @@
   {
    "slug": "buy-sell-share-price-resin-plastic-limited-unlisted-shares",
    "name": "Resin & Plastic Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Diversified",
+   "price": 675.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af75-7d56-a7ce-e80339ff6957.webp?v=1782954219",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-resin-plastic-limited-unlisted-shares"
@@ -1599,8 +1959,8 @@
   {
    "slug": "ring-plus-aqua-limited-unlisted-shares",
    "name": "Ring Plus Aqua Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Automotive",
+   "price": 695.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af76-78bf-b49e-3dca1f9ca063.webp?v=1782954220",
    "url": "https://unlistedzone.com/shares/ring-plus-aqua-limited-unlisted-shares"
@@ -1608,26 +1968,44 @@
   {
    "slug": "ripple-infra-systems-pvt-ltd",
    "name": "Ripple Smart Metering Limited (Formerly known as Ripple Infra Systems Pvt Ltd.)",
-   "sector": "",
-   "price": null,
+   "sector": "Technology",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afed-7cf7-940d-779db4a382eb.webp?v=1782954292",
    "url": "https://unlistedzone.com/shares/ripple-infra-systems-pvt-ltd"
   },
   {
+   "slug": "rite-water-solutions-india-limited",
+   "name": "Rite Water Solutions (India) Limited",
+   "sector": "Construction & Infrastructure",
+   "price": 465.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/rite-water-solutions-india-limited"
+  },
+  {
    "slug": "rkb-global-limited",
    "name": "RKB Global Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Metals & Mining",
+   "price": 112.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afd3-7d4c-b1d2-6208e2b2cc0c.webp?v=1782954254",
    "url": "https://unlistedzone.com/shares/rkb-global-limited"
   },
   {
+   "slug": "rodec-pharma-limited",
+   "name": "Rodec Pharma limited",
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 475.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/rodec-pharma-limited"
+  },
+  {
    "slug": "roop-telsonic-ultrasonix-limited-unlisted-shares",
    "name": "Roop Telsonic Ultrasonix Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 188.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af76-7f84-80c3-88039a240bcc.webp?v=1782954220",
    "url": "https://unlistedzone.com/shares/roop-telsonic-ultrasonix-limited-unlisted-shares"
@@ -1635,8 +2013,8 @@
   {
    "slug": "roots-multiclean-limited-unlisted-share",
    "name": "Roots Multiclean Limited Unlisted Share",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 4000.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af89-7dc3-8691-f328441cf28a.webp?v=1782954231",
    "url": "https://unlistedzone.com/shares/roots-multiclean-limited-unlisted-share"
@@ -1644,8 +2022,8 @@
   {
    "slug": "royal-care-hospitals-unlisted-shares-buy-sell-online",
    "name": "Royalcare Super Speciality Hospitals",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 155.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe9-714b-b8ce-e7dabe3eff39.webp?v=1782954284",
    "url": "https://unlistedzone.com/shares/royal-care-hospitals-unlisted-shares-buy-sell-online"
@@ -1653,8 +2031,8 @@
   {
    "slug": "rrp-electronics-share-price-buy-sell-online",
    "name": "RRP Electronics Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Semiconductors",
+   "price": 108.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b018-7c93-844d-179cd281a63b.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/rrp-electronics-share-price-buy-sell-online"
@@ -1662,8 +2040,8 @@
   {
    "slug": "rrp-s4e-innovation-unlisted-shares-price",
    "name": "RRP S4E innovation Unlisted Shares Price",
-   "sector": "",
-   "price": null,
+   "sector": "Defence",
+   "price": 134.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afd7-7877-8678-8857fe4ac161.webp?v=1782954267",
    "url": "https://unlistedzone.com/shares/rrp-s4e-innovation-unlisted-shares-price"
@@ -1671,8 +2049,8 @@
   {
    "slug": "rydak-syndicate-limited-unlisted-shares",
    "name": "Rydak Syndicate Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Agriculture & Agro-Chemicals",
+   "price": 575.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af77-7a9b-aef4-e7aa513dd508.webp?v=1782954221",
    "url": "https://unlistedzone.com/shares/rydak-syndicate-limited-unlisted-shares"
@@ -1680,17 +2058,35 @@
   {
    "slug": "s3v-vascular-technologies-share-price-buy-sell-online",
    "name": "S3V Vascular Technologies Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 538.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b016-78f2-b4f8-3327cf677572.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/s3v-vascular-technologies-share-price-buy-sell-online"
   },
   {
+   "slug": "sadbhav-futuretech-limited",
+   "name": "Sadbhav Futuretech Limited",
+   "sector": "Energy & Power",
+   "price": 108.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/sadbhav-futuretech-limited"
+  },
+  {
+   "slug": "samicron-precision-technologies-private-limited",
+   "name": "Samicron Precision Technologies Private Limited",
+   "sector": "Technology",
+   "price": 0.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/samicron-precision-technologies-private-limited"
+  },
+  {
    "slug": "buy-sell-share-price-san-engineering-and-locomotive-company-unlisted-shares",
    "name": "San Engineering and Locomotive Company Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 850.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af78-7d2c-82de-282a3017aebb.webp?v=1782954221",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-san-engineering-and-locomotive-company-unlisted-shares"
@@ -1698,8 +2094,8 @@
   {
    "slug": "sbi-general-insurance-unlisted-shares",
    "name": "SBI General Insurance Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Insurance",
+   "price": 2000.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afc8-7146-a9b3-8b6e261b3073.webp?v=1782954249",
    "url": "https://unlistedzone.com/shares/sbi-general-insurance-unlisted-shares"
@@ -1707,17 +2103,44 @@
   {
    "slug": "segmental-infrastructure-development-share-price-buy-sell-online",
    "name": "Segmental Infrastructure Development Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Construction & Infrastructure",
+   "price": 168.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-affa-7504-8c6d-770f07cb2e4e.webp?v=1782954303",
    "url": "https://unlistedzone.com/shares/segmental-infrastructure-development-share-price-buy-sell-online"
   },
   {
+   "slug": "shaya-polymers-limited",
+   "name": "Shaya Polymers Limited",
+   "sector": "Chemicals",
+   "price": 445.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/shaya-polymers-limited"
+  },
+  {
+   "slug": "shree-associates-infraventures-private-limited",
+   "name": "Shree Associates Infraventures Limited",
+   "sector": "Construction & Infrastructure",
+   "price": 125.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/shree-associates-infraventures-private-limited"
+  },
+  {
+   "slug": "shreni-shares-limited",
+   "name": "Shreni Shares Limited",
+   "sector": "Financial Services",
+   "price": 138.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/shreni-shares-limited"
+  },
+  {
    "slug": "shriram-life-insurance-co-ltd-unlisted-shares",
    "name": "Shriram Life Insurance Co. Ltd Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Insurance",
+   "price": 525.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af79-7f84-a92d-59e124fdb771.webp?v=1782954222",
    "url": "https://unlistedzone.com/shares/shriram-life-insurance-co-ltd-unlisted-shares"
@@ -1725,8 +2148,8 @@
   {
    "slug": "sicom-india-limited-unlisted-shares",
    "name": "SICOM India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "NBFC",
+   "price": 85.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afa1-720f-ba36-2d6fbf082946.webp?v=1782954237",
    "url": "https://unlistedzone.com/shares/sicom-india-limited-unlisted-shares"
@@ -1734,8 +2157,8 @@
   {
    "slug": "sigachi-laboratories-limited-unlisted-shares",
    "name": "Sigachi Laboratories Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Trading",
+   "price": 52.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af7a-76f3-9c2b-d89a1f949f7e.webp?v=1782954222",
    "url": "https://unlistedzone.com/shares/sigachi-laboratories-limited-unlisted-shares"
@@ -1743,8 +2166,8 @@
   {
    "slug": "signify-innovations-previously-phillips-lighting-india-unlisted-shares",
    "name": "Signify Innovations (Previously Phillips Lighting) India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Electronics",
+   "price": 875.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af7a-7d0f-8ee6-cdc079950d04.webp?v=1782954223",
    "url": "https://unlistedzone.com/shares/signify-innovations-previously-phillips-lighting-india-unlisted-shares"
@@ -1752,8 +2175,8 @@
   {
    "slug": "sk-finance-share-price-buy-sell-online",
    "name": "SK Finance Limited",
-   "sector": "",
-   "price": null,
+   "sector": "NBFC",
+   "price": 675.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff5-783b-9d7e-3c2589e39069.webp?v=1782954300",
    "url": "https://unlistedzone.com/shares/sk-finance-share-price-buy-sell-online"
@@ -1761,8 +2184,8 @@
   {
    "slug": "smile-microfinance-share-price-buy-sell-online",
    "name": "SMILE Microfinance Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Microfinance",
+   "price": 82.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af7d-730b-9f60-249d77996200.webp?v=1782954224",
    "url": "https://unlistedzone.com/shares/smile-microfinance-share-price-buy-sell-online"
@@ -1770,8 +2193,8 @@
   {
    "slug": "solar-91-cleantech-share-price-buy-sell-online",
    "name": "Solar 91 Cleantech Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 448.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b010-7fe1-9bf6-68d99cc561fb.webp?v=1782954310",
    "url": "https://unlistedzone.com/shares/solar-91-cleantech-share-price-buy-sell-online"
@@ -1779,17 +2202,26 @@
   {
    "slug": "soleos-energy-share-price-buy-sell-online",
    "name": "Soleos Energy Private Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b021-7511-a403-ea937c43a255.webp?v=1782954318",
    "url": "https://unlistedzone.com/shares/soleos-energy-share-price-buy-sell-online"
   },
   {
+   "slug": "spencer-and-company-limited-unlisted-shares",
+   "name": "Spencer and Company Limited Unlisted Shares",
+   "sector": "Unlisted",
+   "price": 1375.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/spencer-and-company-limited-unlisted-shares"
+  },
+  {
    "slug": "spray-engineering-devices-unlisted-shares",
    "name": "Spray Engineering Devices Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Manufacturing & Engineering",
+   "price": 74.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe3-7d95-a1cc-3fab4f1ccb81.webp?v=1782954280",
    "url": "https://unlistedzone.com/shares/spray-engineering-devices-unlisted-shares"
@@ -1797,17 +2229,26 @@
   {
    "slug": "sri-vishnu-shankar-mill-limited-unlisted-shares",
    "name": "Sri Vishnu Shankar Mill Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Apparel & Textiles",
+   "price": 425.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afbc-7dce-9947-49e565fa2891.webp?v=1782954245",
    "url": "https://unlistedzone.com/shares/sri-vishnu-shankar-mill-limited-unlisted-shares"
   },
   {
+   "slug": "srichakra-cement-limited-unlisted-shares",
+   "name": "Srichakra Cement Limited Unlisted Shares",
+   "sector": "Building Materials",
+   "price": 69.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/srichakra-cement-limited-unlisted-shares"
+  },
+  {
    "slug": "sterlite-electric-limited-formerly-sterlite-power-unlisted-shares",
    "name": "Sterlite Electric Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Energy & Power",
+   "price": 498.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af58-7da0-9ad0-24fbc736e4ef.webp?v=1782954206",
    "url": "https://unlistedzone.com/shares/sterlite-electric-limited-formerly-sterlite-power-unlisted-shares"
@@ -1815,8 +2256,8 @@
   {
    "slug": "sterlite-grid-5-share-price-buy-sell-online",
    "name": "Sterlite Grid 5 Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Energy & Power",
+   "price": 348.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff5-70ce-aa2f-26ac498e4959.webp?v=1782954299",
    "url": "https://unlistedzone.com/shares/sterlite-grid-5-share-price-buy-sell-online"
@@ -1824,8 +2265,8 @@
   {
    "slug": "sun-drops-energia-private-limited",
    "name": "Sun Drops Energia Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Renewable Energy",
+   "price": 318.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b01c-7b0f-8e22-3b32c6271ee1.webp?v=1783471783",
    "url": "https://unlistedzone.com/shares/sun-drops-energia-private-limited"
@@ -1833,8 +2274,8 @@
   {
    "slug": "sunday-proptech-share-price-buy-sell-online",
    "name": "Sunday Proptech Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Real Estate",
+   "price": 7.5,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b015-7354-b4aa-80948b441889.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/sunday-proptech-share-price-buy-sell-online"
@@ -1842,8 +2283,8 @@
   {
    "slug": "t-stanes-and-company-limited",
    "name": "T Stanes and Company Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Agriculture & Agro-Chemicals",
+   "price": 824.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afa3-77f1-ab89-5a3a4c18fe5c.webp?v=1782954237",
    "url": "https://unlistedzone.com/shares/t-stanes-and-company-limited"
@@ -1851,17 +2292,26 @@
   {
    "slug": "tea-time-unlisted-shares",
    "name": "Tea Time Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Hospitality & Tourism",
+   "price": 36.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afc0-70c9-83e8-3603fced9ac9.webp?v=1782954245",
    "url": "https://unlistedzone.com/shares/tea-time-unlisted-shares"
   },
   {
+   "slug": "tesla-power-equipments-and-projects-limited",
+   "name": "Tesla Power Equipments And Projects Limited",
+   "sector": "Manufacturing & Engineering",
+   "price": 1625.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/tesla-power-equipments-and-projects-limited"
+  },
+  {
    "slug": "thalappakatti-hotels-private-limited",
    "name": "Thalappakatti Hotels Private Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Hospitality & Tourism",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-aff2-7355-ba67-4231b1139df6.webp?v=1782954298",
    "url": "https://unlistedzone.com/shares/thalappakatti-hotels-private-limited"
@@ -1869,8 +2319,8 @@
   {
    "slug": "the-scottish-assam-india-limited-unlisted-shares",
    "name": "The Scottish Assam (India) Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Agriculture & Agro-Chemicals",
+   "price": 775.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af81-7b1e-a87d-a57bc1131a30.webp?v=1782954225",
    "url": "https://unlistedzone.com/shares/the-scottish-assam-india-limited-unlisted-shares"
@@ -1878,8 +2328,8 @@
   {
    "slug": "ticker-limited-share-price-buy-sell-online",
    "name": "Ticker Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Technology",
+   "price": 22.5,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b006-7643-8302-18252ad6c6c6.webp?v=1782954306",
    "url": "https://unlistedzone.com/shares/ticker-limited-share-price-buy-sell-online"
@@ -1887,8 +2337,8 @@
   {
    "slug": "buy-sell-latest-price-trl-krosaki-refractories-unlisted-shares",
    "name": "TRL Krosaki Refractories Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Building Materials",
+   "price": 1675.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af9f-7d10-ab61-ca3cff098060.webp?v=1782954237",
    "url": "https://unlistedzone.com/shares/buy-sell-latest-price-trl-krosaki-refractories-unlisted-shares"
@@ -1896,8 +2346,8 @@
   {
    "slug": "urban-tots-unlisted-shares",
    "name": "Urban Tots Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 78.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afc3-7e71-aaaa-ceddfc4ec8f3.webp?v=1782954247",
    "url": "https://unlistedzone.com/shares/urban-tots-unlisted-shares"
@@ -1905,8 +2355,8 @@
   {
    "slug": "usha-shriram-unlisted-share",
    "name": "Usha Shriram Unlisted Share",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 195.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afda-7d2e-82b5-9994f5ee48c9.webp?v=1782954274",
    "url": "https://unlistedzone.com/shares/usha-shriram-unlisted-share"
@@ -1914,8 +2364,8 @@
   {
    "slug": "utkarsh-micro-financecore-invest-unlisted-shares",
    "name": "UTKARSH COREINVEST LIMITED",
-   "sector": "",
-   "price": null,
+   "sector": "NBFC",
+   "price": 125.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af82-7ebe-97ad-b0e5ca0811c4.webp?v=1782954226",
    "url": "https://unlistedzone.com/shares/utkarsh-micro-financecore-invest-unlisted-shares"
@@ -1923,8 +2373,8 @@
   {
    "slug": "veeda-clinical-research-unlisted-shares-buy-sell-online",
    "name": "Veeda Clinical Research Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Healthcare & Pharmaceuticals",
+   "price": 385.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe7-7052-a61a-84a42d323740.webp?v=1782954281",
    "url": "https://unlistedzone.com/shares/veeda-clinical-research-unlisted-shares-buy-sell-online"
@@ -1932,8 +2382,8 @@
   {
    "slug": "veremax-technologie-services-share-price-buy-sell-online",
    "name": "Veremax Technologie Services Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Telecom",
+   "price": 360.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b027-755a-9c2f-43c80f27cff4.webp?v=1782954322",
    "url": "https://unlistedzone.com/shares/veremax-technologie-services-share-price-buy-sell-online"
@@ -1941,26 +2391,44 @@
   {
    "slug": "buy-sell-share-price-philips-domestic-appliances-india-unlisted-shares",
    "name": "Versuni India Home Solutions Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Consumer Goods & Services",
+   "price": 750.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afb0-7d52-90a6-329bd2b73034.webp?v=1782954238",
    "url": "https://unlistedzone.com/shares/buy-sell-share-price-philips-domestic-appliances-india-unlisted-shares"
   },
   {
+   "slug": "vervesemi-microelectronics-pvt-ltd",
+   "name": "Vervesemi Microelectronics Pvt Ltd.",
+   "sector": "Semiconductors",
+   "price": 0.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/vervesemi-microelectronics-pvt-ltd"
+  },
+  {
    "slug": "vivriti-capital-share-price-buy-sell-online",
    "name": "Vivriti Finance Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Fintech",
+   "price": 425.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe1-7043-9a5c-a601625e1050.webp?v=1782954279",
    "url": "https://unlistedzone.com/shares/vivriti-capital-share-price-buy-sell-online"
   },
   {
+   "slug": "vivriti-next-limited",
+   "name": "Vivriti Next Limited",
+   "sector": "Fintech",
+   "price": 32.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/vivriti-next-limited"
+  },
+  {
    "slug": "vyara-tiles-limited",
    "name": "Vyara Tiles Limited",
-   "sector": "",
-   "price": null,
+   "sector": "Construction & Infrastructure",
+   "price": 0.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afee-7976-940d-903cdc7c151d.webp?v=1782954293",
    "url": "https://unlistedzone.com/shares/vyara-tiles-limited"
@@ -1968,17 +2436,26 @@
   {
    "slug": "xerox-india-limited-unlisted-shares",
    "name": "Xerox India Limited Unlisted Shares",
-   "sector": "",
-   "price": null,
+   "sector": "Printing & Stationery",
+   "price": 225.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af3c-756c-a6aa-af83b17bdd4b.webp?v=1782954179",
    "url": "https://unlistedzone.com/shares/xerox-india-limited-unlisted-shares"
   },
   {
+   "slug": "yogiji-digi-limited",
+   "name": "YOGIJI DIGI LIMITED",
+   "sector": "Manufacturing & Engineering",
+   "price": 288.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/yogiji-digi-limited"
+  },
+  {
    "slug": "zak-venture-ltd",
    "name": "Zak Venture Ltd",
-   "sector": "",
-   "price": null,
+   "sector": "Oil & Gas",
+   "price": 165.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afff-7e3e-bb3d-483453678d47.webp?v=1782954305",
    "url": "https://unlistedzone.com/shares/zak-venture-ltd"
@@ -1986,8 +2463,8 @@
   {
    "slug": "zepto-share-price-buy-sell-unlisted-shares",
    "name": "Zepto Unlisted Shares (Equity)",
-   "sector": "",
-   "price": null,
+   "sector": "E-Commerce & Internet",
+   "price": 26.5,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b01c-7343-ab3e-9cdadc27ceb8.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/zepto-share-price-buy-sell-unlisted-shares"
