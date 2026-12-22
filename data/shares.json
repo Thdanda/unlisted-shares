@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:19:10+00:00",
+ "updated": "2026-12-22T17:37:16+00:00",
  "source": "https://unlistedzone.com/shares",
  "count": 274,
  "shares": [
@@ -7,7 +7,7 @@
    "slug": "63sats-cybertech-limited",
    "name": "63sats Cybertech Limited",
    "sector": "Cybersecurity",
-   "price": 24.95,
+   "price": 25.5,
    "status": "Available",
    "logo": null,
    "url": "https://unlistedzone.com/shares/63sats-cybertech-limited"
@@ -907,7 +907,7 @@
    "slug": "hdfc-securities-limited-share-price-buy-sell-hdfc-securities-unlisted-shares",
    "name": "HDFC Securities Limited Unlisted Shares",
    "sector": "Capital Markets",
-   "price": 8400.0,
+   "price": 8250.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af41-7ab3-8f18-062c33f62d47.webp?v=1782954189",
    "url": "https://unlistedzone.com/shares/hdfc-securities-limited-share-price-buy-sell-hdfc-securities-unlisted-shares"
@@ -925,7 +925,7 @@
    "slug": "hella-infra-market-share-price-buy-sell-online",
    "name": "Hella Infra Market Limited",
    "sector": "Construction & Infrastructure",
-   "price": 92500.0,
+   "price": 97500.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b002-7c49-ba73-2cbef187a94a.webp?v=1782954305",
    "url": "https://unlistedzone.com/shares/hella-infra-market-share-price-buy-sell-online"
@@ -1078,7 +1078,7 @@
    "slug": "ikf-finance-share-price-buy-sell-online",
    "name": "IKF Finance Limited Unlisted Shares",
    "sector": "NBFC",
-   "price": 238.0,
+   "price": 228.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af95-70ba-b8e8-ec02359f0770.webp?v=1782954236",
    "url": "https://unlistedzone.com/shares/ikf-finance-share-price-buy-sell-online"
@@ -1132,7 +1132,7 @@
    "slug": "indian-gas-exchange-share-price-buy-sell-online",
    "name": "Indian Gas Exchange Limited",
    "sector": "Capital Markets",
-   "price": 475.0,
+   "price": 478.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b01f-7374-9104-ad39bcfa04c8.webp?v=1782954316",
    "url": "https://unlistedzone.com/shares/indian-gas-exchange-share-price-buy-sell-online"
@@ -1141,7 +1141,7 @@
    "slug": "indian-potash-limited-unlisted-share-buy-sell-share-price",
    "name": "Indian Potash Limited Unlisted Share",
    "sector": "Agriculture & Agro-Chemicals",
-   "price": 2795.0,
+   "price": 2750.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af57-752b-b43c-2c8ee75da03e.webp?v=1782954206",
    "url": "https://unlistedzone.com/shares/indian-potash-limited-unlisted-share-buy-sell-share-price"
@@ -1150,7 +1150,7 @@
    "slug": "share-price-indofil-industries-limited-buy-sell-unlisted-shares",
    "name": "Indofil Industries Limited Unlisted Shares",
    "sector": "Agriculture & Agro-Chemicals",
-   "price": 1725.0,
+   "price": 1750.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af56-7527-bb65-2001f4cc8341.webp?v=1782954205",
    "url": "https://unlistedzone.com/shares/share-price-indofil-industries-limited-buy-sell-unlisted-shares"
@@ -1303,7 +1303,7 @@
    "slug": "jsr-dynamics-share-price-buy-sell-online",
    "name": "JSR Dynamics Limited",
    "sector": "Defence",
-   "price": 11750.0,
+   "price": 12250.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b004-715e-9ce2-39868f4cf58d.webp?v=1782954306",
    "url": "https://unlistedzone.com/shares/jsr-dynamics-share-price-buy-sell-online"
@@ -1357,7 +1357,7 @@
    "slug": "kineco-limited-unlisted-share",
    "name": "Kineco Limited Unlisted Share",
    "sector": "Defence",
-   "price": 3685.0,
+   "price": 3650.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-affe-7fe9-88d3-1adbfdbd5dd1.webp?v=1782954304",
    "url": "https://unlistedzone.com/shares/kineco-limited-unlisted-share"
@@ -1483,7 +1483,7 @@
    "slug": "matrix-gas-and-renewables-unlisted-shares",
    "name": "Matrix Gas And Renewables Unlisted Shares",
    "sector": "Energy & Power",
-   "price": 4.23,
+   "price": 3.75,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe1-7efb-87d7-55fbbc5ce427.webp?v=1782954279",
    "url": "https://unlistedzone.com/shares/matrix-gas-and-renewables-unlisted-shares"
@@ -1528,7 +1528,7 @@
    "slug": "msei-share-price-buy-sell-unlisted-shares-of-msei-metropolitan-stock-exchange",
    "name": "Metropolitan Stock Exchange (MSEI) Unlisted Shares",
    "sector": "Financial Services",
-   "price": 6.75,
+   "price": 6.85,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af55-76fd-b9f8-36885e9aa171.webp?v=1782954205",
    "url": "https://unlistedzone.com/shares/msei-share-price-buy-sell-unlisted-shares-of-msei-metropolitan-stock-exchange"
@@ -1708,7 +1708,7 @@
    "slug": "onix-renewable-unlisted-shares-buy-sell-online",
    "name": "Onix Renewable Limited",
    "sector": "Renewable Energy",
-   "price": 42.0,
+   "price": 41.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe9-788f-8b01-2759d950ed91.webp?v=1782954287",
    "url": "https://unlistedzone.com/shares/onix-renewable-unlisted-shares-buy-sell-online"
@@ -2113,7 +2113,7 @@
    "slug": "shaya-polymers-limited",
    "name": "Shaya Polymers Limited",
    "sector": "Chemicals",
-   "price": 445.0,
+   "price": 515.0,
    "status": "Available",
    "logo": null,
    "url": "https://unlistedzone.com/shares/shaya-polymers-limited"
