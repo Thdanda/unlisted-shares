@@ -33,6 +33,7 @@
   .empty{padding:40px;text-align:center;color:var(--muted)}
   footer{margin-top:28px;font-size:12px;color:var(--muted)}
   footer b{color:var(--warn)}
+  [hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -40,6 +41,8 @@
   <h1>Unlisted Shares – Indicative Price List</h1>
   <p class="sub">All unlisted and pre-IPO shares, refreshed automatically every day.</p>
 
+  <div id="detail" hidden></div>
+  <div id="list">
   <div class="tools">
     <input id="q" type="search" placeholder="Search company or sector…" autocomplete="off">
     <select id="sector"><option value="">All sectors</option></select>
@@ -57,12 +60,11 @@
 
   <div class="meta" id="meta">Loading…</div>
   <div class="grid" id="grid"></div>
+  </div>
 
   <footer>
-    <p><b>Disclaimer:</b> Prices are indicative and taken from
-    <a href="https://unlistedzone.com/shares" target="_blank" rel="noopener">unlistedzone.com</a>.
-    This page is for information only, is not investment advice and is not a trading platform.
-    Unlisted shares are illiquid and risky; do your own research and consult a SEBI-registered adviser.</p>
+    <p><b>Disclaimer:</b> Indicative prices, for information only. Not investment advice.</p>
+    <p>Data source: unlistedzone.com</p>
   </footer>
 </div>
 
@@ -86,7 +88,7 @@ function render() {
     return a.name.localeCompare(b.name);
   });
   $("grid").innerHTML = list.length ? list.map(s => `
-    <div class="card">
+    <div class="card" onclick="location.hash='${esc(s.slug)}'" style="cursor:pointer">
       <div class="top">
         ${s.logo ? `<img class="logo" src="${esc(s.logo)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=logo>${esc(initials(s.name))}</div>'">`
                  : `<div class="logo">${esc(initials(s.name))}</div>`}
@@ -95,11 +97,37 @@ function render() {
       <div class="price">${inr(s.price)}<small>indicative</small></div>
       <div class="row">
         <span class="tag ${s.status === "Available" ? "" : "na"}">${esc(s.status)}</span>
-        <a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Details →</a>
+        <a class="btn" href="#${esc(s.slug)}">View details</a>
       </div>
     </div>`).join("") : `<div class="empty">No shares match your search.</div>`;
   $("meta").textContent = `Showing ${list.length} of ${ALL.length} shares` + (window.__updated ? ` · Last updated ${window.__updated}` : "");
 }
+
+
+let DET = {}, HIST = {};
+function chart(h) {
+  if (!h.length) return "<p class='sub'>No price recorded yet.</p>";
+  const p = h.map(x => x[1]), lo = Math.min(...p), hi = Math.max(...p);
+  const X = i => h.length === 1 ? 300 : 10 + i * 580 / (h.length - 1);
+  const Y = v => hi === lo ? 100 : 180 - (v - lo) * 160 / (hi - lo);
+  return `<svg viewBox="0 0 600 200" style="width:100%" role="img" aria-label="Price history">
+    <polyline fill="none" stroke="var(--accent)" stroke-width="2" points="${p.map((v, i) => X(i) + "," + Y(v)).join(" ")}"/>
+    ${p.map((v, i) => `<circle cx="${X(i)}" cy="${Y(v)}" r="3" fill="var(--accent)"><title>${esc(h[i][0])}: ${inr(v)}</title></circle>`).join("")}</svg>
+    <p class="sub">${esc(h[0][0])} to ${esc(h[h.length - 1][0])} · low ${inr(lo)} · high ${inr(hi)}</p>`;
+}
+function route() {
+  const s = ALL.find(x => x.slug === location.hash.slice(1));
+  $("detail").hidden = !s; $("list").hidden = !!s;
+  if (!s) return;
+  $("detail").innerHTML = `<p><a class="btn" href="#">Back to all shares</a></p>
+    <div class="card"><div class="name">${esc(s.name)}</div><div class="sector">${esc(s.sector)} · ${esc(s.status)}</div>
+    <div class="price">${s.price ? inr(s.price) : "–"}<small>indicative</small></div>${chart(HIST[s.slug] || [])}</div>
+    <div class="grid" style="margin-top:12px">${Object.entries(DET[s.slug] || {}).map(([k, v]) => `<div class="card"><div class="sector">${esc(k)}</div><b>${esc(v)}</b></div>`).join("")}</div>`;
+  scrollTo(0, 0);
+}
+const get = f => fetch("data/" + f, {cache: "no-cache"}).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+Promise.all([get("details.json"), get("history.json")]).then(([d, h]) => { DET = d; HIST = h; route(); });
+addEventListener("hashchange", route);
 
 fetch("data/shares.json", {cache: "no-cache"})
   .then(r => r.json())
@@ -108,7 +136,7 @@ fetch("data/shares.json", {cache: "no-cache"})
     window.__updated = new Date(d.updated).toLocaleString("en-IN", {dateStyle: "medium", timeStyle: "short"});
     [...new Set(ALL.map(s => s.sector).filter(Boolean))].sort()
       .forEach(s => $("sector").insertAdjacentHTML("beforeend", `<option>${esc(s)}</option>`));
-    render();
+    render(); route();
   })
   .catch(() => { $("meta").textContent = "Could not load data/shares.json. If you opened this file directly, serve it over http (e.g. python -m http.server) or use GitHub Pages."; });
 
