@@ -1,5 +1,5 @@
-"""Per-share key figures (data/details.json) and daily price history (data/history.json)."""
-import json, time
+"""Per-share About text, key figures and financial tables (data/details.json) plus daily price history (data/history.json)."""
+import json, re, time
 from pathlib import Path
 from bs4 import BeautifulSoup
 from scrape import fetch
@@ -15,20 +15,64 @@ def load(name):
 def save(name, obj):
     (DATA / name).write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
+def cell(td):
+    t = td.get_text(" ", strip=True)
+    m = re.match(r"^(.*?)\s*([▲▼]\s*\S+)$", t)
+    return [m.group(1), m.group(2).replace(" ", "")] if m else [t, ""]
+
+def kind(labels):
+    j = " | ".join(labels).lower()
+    if re.search(r"total assets|liabilit|net worth|borrowing|reserves|equity capital|share capital", j): return "Balance sheet"
+    if re.search(r"operating|investing|financing|cash", j): return "Cash flow"
+    return "Income"
+
+def tables(soup):
+    out = []
+    for tb in soup.find_all("table"):
+        trs = tb.find_all("tr")
+        if len(trs) < 2: continue
+        head = [c.get_text(" ", strip=True) for c in trs[0].find_all(["th", "td"])]
+        if not head or head[0].lower() != "particulars": continue
+        cols = [re.sub(r"\s*Latest$", "", c) for c in head[1:]]
+        rows = []
+        for tr in trs[1:]:
+            tds = tr.find_all(["td", "th"])
+            if len(tds) >= 2:
+                rows.append([tds[0].get_text(" ", strip=True)] + [cell(td) for td in tds[1:]])
+        if rows:
+            out.append({"per": "Annual" if all(re.match(r"FY", c, re.I) for c in cols) else "Quarterly",
+                        "st": kind([r[0] for r in rows]), "cols": cols, "rows": rows})
+    return out
+
 def parse(html, name=""):
-    s = list(BeautifulSoup(html, "html.parser").stripped_strings)
+    soup = BeautifulSoup(html, "html.parser")
+    s = list(soup.stripped_strings)
     out = {}
-    if "About the company" in s:
+    head = soup.find(lambda e: e.name in ("h2", "h3") and e.get_text().strip().startswith("About the company"))
+    paras = []
+    if head:
+        for e in head.find_all_next(["p", "h2", "h3"]):
+            if e.name != "p":
+                if e.get_text().strip().startswith("Key data"): break
+                continue
+            txt = re.sub(r"\s+", " ", e.get_text()).strip()
+            if txt: paras.append(txt)
+    if paras:
+        out["about"] = "\n".join(paras)[:8000]
+    elif "About the company" in s:
         i = s.index("About the company")
         j = next((k for k in range(i + 1, len(s)) if s[k].startswith("Key data")), i + 1)
         parts = s[i + 1:j]
         if parts and (parts[0].lower() == name.lower() or (len(parts[0]) < 80 and not parts[0].endswith("."))):
             parts = parts[1:]
         if parts:
-            out["about"] = "\n".join(parts)[:3000]
+            out["about"] = "\n".join(parts)[:8000]
     for i, t in enumerate(s[:-1]):
         if t in LABELS and t not in out:
             out[t] = s[i + 1]
+    fin = tables(soup)
+    if fin:
+        out["fin"] = fin
     return out
 
 def main():
