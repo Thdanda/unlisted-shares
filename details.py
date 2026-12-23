@@ -15,9 +15,17 @@ def load(name):
 def save(name, obj):
     (DATA / name).write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
-def parse(html):
+def parse(html, name=""):
     s = list(BeautifulSoup(html, "html.parser").stripped_strings)
     out = {}
+    if "About the company" in s:
+        i = s.index("About the company")
+        j = next((k for k in range(i + 1, len(s)) if s[k].startswith("Key data")), i + 1)
+        parts = s[i + 1:j]
+        if parts and (parts[0].lower() == name.lower() or (len(parts[0]) < 80 and not parts[0].endswith("."))):
+            parts = parts[1:]
+        if parts:
+            out["about"] = "\n".join(parts)[:3000]
     for i, t in enumerate(s[:-1]):
         if t in LABELS and t not in out:
             out[t] = s[i + 1]
@@ -29,7 +37,7 @@ def main():
     day = data["updated"][:10]
     for n, s in enumerate(data["shares"], 1):
         html = fetch(s["url"])
-        details[s["slug"]] = (parse(html) if html else {}) or old.get(s["slug"], {})
+        details[s["slug"]] = (parse(html, s["name"]) if html else {}) or old.get(s["slug"], {})
         if s["price"]:
             h = [x for x in hist.get(s["slug"], []) if x[0] != day]
             hist[s["slug"]] = h + [[day, s["price"]]]

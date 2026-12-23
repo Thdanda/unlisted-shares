@@ -5,41 +5,213 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unlisted Shares India – Indicative Price List</title>
 <meta name="description" content="Daily-updated list of unlisted and pre-IPO shares in India with indicative prices.">
+<meta name="theme-color" content="#1B2438">
+<meta name="color-scheme" content="only light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#f6f7f9;--card:#fff;--text:#1a1d23;--muted:#667085;--line:#e4e7ec;--accent:#0b6b4f;--accent-soft:#e3f3ed;--warn:#b42318;}
-  @media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#171b21;--text:#eceff3;--muted:#98a2b3;--line:#262c35;--accent:#4cc79a;--accent-soft:#16312a;--warn:#f97066;}}
-  *{box-sizing:border-box}
-  body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
-  .wrap{max-width:1100px;margin:0 auto;padding:20px 16px 48px}
-  h1{font-size:24px;margin:8px 0 2px}
-  .sub{color:var(--muted);margin:0 0 16px}
-  .tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
-  input,select{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text)}
-  input{flex:1 1 240px}
-  .meta{color:var(--muted);font-size:13px;margin-bottom:12px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
-  .top{display:flex;gap:10px;align-items:center}
-  .logo{width:40px;height:40px;border-radius:10px;object-fit:contain;background:#fff;border:1px solid var(--line);flex:none;display:grid;place-items:center;font-weight:600;color:var(--muted)}
-  .name{font-weight:600;line-height:1.25}
-  .sector{font-size:12px;color:var(--muted)}
-  .price{font-size:22px;font-weight:700}
-  .price small{font-size:11px;font-weight:500;color:var(--muted);margin-left:4px}
-  .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
-  .tag{font-size:12px;padding:3px 9px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
-  .tag.na{background:transparent;border:1px solid var(--line);color:var(--muted)}
-  a.btn{font-size:13px;color:var(--accent);text-decoration:none;font-weight:600}
-  a.btn:hover{text-decoration:underline}
-  .empty{padding:40px;text-align:center;color:var(--muted)}
-  footer{margin-top:28px;font-size:12px;color:var(--muted)}
-  footer b{color:var(--warn)}
-  [hidden]{display:none!important}
+body{margin:0}
+
+/* ---- shared site styles (same as every other page) ---- */
+/* compatibility */
+@media(max-width:420px){html body #ms .nb .logo{font-size:16px;line-height:1.15}html body #ms a.wa{padding:10px 14px;font-size:13px;right:12px;bottom:12px}html body #ms .nb nav{gap:10px}}
+html{-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%;color-scheme:only light}
+#ms,#ms *,#ms *:before,#ms *:after{-webkit-tap-highlight-color:transparent}
+#ms a,#ms button,#ms .btn,#ms [role=button],#ms [role=tab],#ms label,#ms input[type=range]{touch-action:manipulation}
+#ms img,#ms svg,#ms video{max-width:100%}
+#ms button,#ms input,#ms select,#ms textarea{font-family:inherit}
+#ms input[type=text],#ms input[type=email],#ms input[type=tel],#ms input[type=number],#ms select,#ms textarea{-webkit-appearance:none;-moz-appearance:none;appearance:none;border-radius:6px}
+@media(max-width:900px){#ms input[type=text],#ms input[type=email],#ms input[type=tel],#ms input[type=number],#ms select,#ms textarea{font-size:16px}}
+@media(hover:none){#ms a:hover,#ms button:hover{transition:none}}
+#ms .wa{margin-bottom:env(safe-area-inset-bottom,0px);margin-right:env(safe-area-inset-right,0px)}
+html{scroll-padding-top:104px}@media(max-width:700px){html{scroll-padding-top:116px}}
+#ms{--ink:#1B2438;--deep:#B51A2B;--paper:#F8F7F8;--line:#E1E3EA;--gain:#B51A2B;--gold:#E6715A;--mute:#5D677B;
+font-family:'Public Sans',system-ui,sans-serif;color:var(--ink);background:radial-gradient(800px 460px at 88% 140px,#E5E8EE,transparent 65%),radial-gradient(600px 400px at 0% 55%,#FFDED2,transparent 60%),#F8F7F8;line-height:1.6;font-size:17px;overflow:clip}
+#ms *{box-sizing:border-box;margin:0;padding:0}
+#ms a{color:inherit;text-decoration:none}
+#ms h1,#ms h2,#ms h3{font-family:'Spectral',serif;line-height:1.1;font-weight:600;letter-spacing:-.015em}
+#ms h3{letter-spacing:0}
+#ms .w{max-width:1160px;margin:0 auto;padding:0 24px}
+#ms section{padding:96px 0}
+#ms .nb{position:sticky;top:0;z-index:50;background:rgba(248,247,248,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(225,228,235,.8)}
+#ms nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:20px}
+#ms .logo{font-family:'Spectral',serif;font-weight:700;font-size:22px;white-space:nowrap}
+#ms .logo i{display:inline-block;width:12px;height:12px;background:var(--gold);border-radius:2px;transform:rotate(45deg);margin-right:10px}
+#ms nav ul{display:flex;gap:26px;list-style:none;font-weight:500;font-size:15px}
+#ms nav ul a:hover,#ms nav ul a[aria-current]{color:var(--deep)}
+#ms nav ul a[aria-current]{border-bottom:2px solid var(--gold);padding-bottom:3px}
+#ms .btn{display:inline-block;background:var(--deep);color:#FFFFFF!important;padding:14px 26px;border-radius:4px;font-weight:600;font-size:15px;transition:.2s;border:2px solid var(--deep);cursor:pointer;font-family:inherit;line-height:1.3;text-align:center}
+#ms .btn:hover{background:var(--ink);border-color:var(--ink)}
+#ms .btn.o{background:transparent;color:var(--ink)!important;border-color:var(--ink)}
+#ms .btn.o:hover{background:var(--ink);color:#FFFFFF!important}
+#ms .btn.g{background:var(--gold);border-color:var(--gold);color:var(--ink)!important}
+#ms .btn.g:hover{background:#FFFFFF;border-color:#FFFFFF}
+#ms .btn.ol{background:transparent;color:#FFFFFF!important;border-color:rgba(255,255,255,.55)}
+#ms .wa{position:fixed;right:22px;bottom:22px;z-index:60;background:var(--gold);color:var(--ink)!important;padding:14px 22px;border-radius:4px;font-weight:600;font-size:15px;box-shadow:0 14px 30px -10px rgba(27,36,56,.55);display:flex;align-items:center;gap:10px;transition:.2s}
+#ms .wa:hover{background:var(--ink);color:#FFFFFF!important}
+#ms .wa i{width:10px;height:10px;border-radius:50%;background:var(--deep);animation:pl 2s infinite}
+@keyframes pl{70%{box-shadow:0 0 0 10px rgba(181,26,43,0)}100%{box-shadow:0 0 0 0 rgba(181,26,43,0)}}
+#ms footer{padding:48px 0 40px;color:var(--mute);font-size:13.5px;border-top:1px solid var(--line)}
+#ms footer .r{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:22px;font-size:15px;color:var(--ink)}
+#ms footer p{max-width:900px;margin-top:10px}
+#ms .todo{background:#FFE1D6;padding:0 4px;border-radius:2px;color:var(--ink)!important}
+#ms a:focus-visible,#ms button:focus-visible,#ms input:focus-visible,#ms summary:focus-visible,#ms label:focus-within{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:900px){
+#ms nav ul{display:none}
+#ms nav{gap:12px}#ms nav .btn{padding:12px 16px;flex:none}
+#ms .logo{white-space:normal}
+#ms .sh{grid-template-columns:1fr;gap:20px}
+#ms section{padding:64px 0}
+#ms .cta{padding:40px 28px}
+#ms .wa{right:14px;bottom:14px;padding:12px 18px}}
+/* ---- design layer v2 (no content or colour changes) ---- */
+#ms{background:radial-gradient(900px 520px at 92% 80px,#E5E8EE,transparent 65%),radial-gradient(700px 480px at -5% 45%,#FFDED2,transparent 62%),#F8F7F8}
+#ms .logo i{width:14px;height:14px;box-shadow:0 0 0 4px rgba(230,113,90,.22)}
+#ms .nb{box-shadow:0 8px 24px -22px rgba(27,36,56,.6)}
+#ms .btn{box-shadow:0 10px 22px -14px rgba(181,26,43,.7)}
+#ms .btn:hover{transform:translateY(-2px)}
+#ms .btn.o,#ms .btn.ol{box-shadow:none}
+#ms nav ul li{position:relative}
+#ms nav ul li.dd>a:after{content:'';display:inline-block;width:6px;height:6px;margin:0 0 3px 8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);transition:transform .2s}
+#ms nav ul li.dd:hover>a:after,#ms nav ul li.dd:focus-within>a:after{transform:rotate(225deg) translate(-2px,-2px)}
+#ms .sub{position:absolute;top:100%;left:-22px;min-width:340px;margin-top:16px;padding:8px;background:#FFFFFF;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;box-shadow:0 30px 50px -28px rgba(27,36,56,.55);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s,transform .18s,visibility .18s}
+#ms .sub:before{content:'';position:absolute;left:0;right:0;top:-20px;height:20px}
+#ms .dd:hover .sub,#ms .dd:focus-within .sub{opacity:1;visibility:visible;transform:none}
+#ms nav ul .sub a{display:block;padding:12px 14px;border-radius:6px;border-bottom:0;line-height:1.35}
+#ms nav ul .sub a b{display:block;font-family:'Spectral',serif;font-size:17px;font-weight:600;color:var(--ink)}
+#ms nav ul .sub a small{display:block;font-size:13px;font-weight:400;color:var(--mute);margin-top:2px}
+#ms nav ul .sub a:hover,#ms nav ul .sub a[aria-current]{background:#FFE1D6;border-bottom:0}
+#ms nav ul .sub a[aria-current] b{color:var(--deep)}
+@media(prefers-reduced-motion:reduce){#ms .sub{transition:none}}
+@media(max-width:600px){#ms .st,#ms .gd{grid-template-columns:1fr}}
+#ms .mb,#ms .mbo{display:none}
+@media(max-width:980px){
+#ms .nb nav{position:relative}
+#ms .mb{display:inline-flex;align-items:center;gap:10px;background:transparent;border:2px solid var(--ink);color:var(--ink);padding:10px 14px;border-radius:4px;font:600 15px/1 'Public Sans',system-ui,sans-serif;cursor:pointer;flex:none}
+#ms .mb:hover{background:var(--ink);color:#FFFFFF}
+#ms .mb i{display:block;position:relative;width:18px;height:2px;background:currentColor;border-radius:2px;transition:background .2s}
+#ms .mb i:before,#ms .mb i:after{content:'';position:absolute;left:0;width:18px;height:2px;background:currentColor;border-radius:2px;transition:transform .25s,top .25s}
+#ms .mb i:before{top:-6px}#ms .mb i:after{top:6px}
+#ms .nb.open .mb i{background:transparent}
+#ms .nb.open .mb i:before{top:0;transform:rotate(45deg)}
+#ms .nb.open .mb i:after{top:0;transform:rotate(-45deg)}
+#ms .nb nav>ul{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:2px;background:#FFFFFF;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:0 0 10px 10px;padding:8px;box-shadow:0 30px 50px -28px rgba(27,36,56,.45);max-height:calc(100vh - 100px);max-height:calc(100dvh - 100px);overflow-y:auto;z-index:70}
+#ms .nb.open nav>ul{display:flex}
+#ms .nb nav>ul>li>a{display:block;padding:12px 14px;border-radius:6px;border-bottom:0}
+#ms .nb nav>ul>li>a:hover{background:#FFE1D6}
+#ms .nb nav>ul li.dd>a:after{display:none}
+#ms .nb nav>ul .sub{position:static;opacity:1;visibility:visible;transform:none;min-width:0;margin:0 0 6px 14px;padding:0 0 0 6px;border:0;border-left:2px solid var(--gold);border-radius:0;box-shadow:none;background:transparent}
+#ms .nb nav>ul .sub:before{display:none}
+#ms .nb nav>ul .sub a{padding:9px 12px}
+#ms .nb nav>ul .sub a b{font-size:16px}
+#ms .nb nav>ul .sub a small{display:none}
+#ms .mbo{display:block}
+}
+@media(max-width:600px){#ms .nb nav>.btn{display:none}}
+@media(prefers-reduced-motion:reduce){#ms .mb i,#ms .mb i:before,#ms .mb i:after{transition:none}}
+/* ===== CINEMATIC THEME (same brand colours) ===== */
+html body{margin:0;background:#161E2F}
+html body #ms .nb{background:rgba(22,30,47,.97);border-bottom:1px solid rgba(255,165,134,.22);box-shadow:none;color:#E5E8EE}
+html body #ms .nb .logo{color:#FFFFFF}
+html body #ms .nb nav>ul>li>a:hover{color:#FFA586}
+html body #ms .nb .sub a{color:#1B2438}
+html body #ms .nb .btn{background:linear-gradient(135deg,#FFA586,#E6715A);border-color:#FFA586;color:#1B2438!important;border-radius:99px}
+html body #ms .nb .mb{border-color:rgba(255,255,255,.6);color:#FFFFFF}
+@media(max-width:980px){html body #ms .nb nav>ul>li>a{color:#1B2438}html body #ms .nb nav>ul>li>a:hover{color:#B51A2B}}
+/* pill buttons with arrow dot */
+html body #ms .bt .btn,html body #ms .cta .btn{border-radius:99px;display:inline-flex;align-items:center;gap:14px;padding:8px 8px 8px 24px}
+html body #ms .bt .btn:after,html body #ms .cta .btn:after{content:'\2197';width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#1B2438;color:#FFA586;font-size:17px;flex:none}
+html body #ms .bt .btn.ol2:after,html body #ms .bt .btn.o:after{background:rgba(230,113,90,.22);color:inherit}
+html body #ms .bt .btn:not(.gd):not(.ol2):not(.o):after{background:#FFA586;color:#1B2438}
+/* inner page heroes */
+html body #ms .hp,html body #ms .hr,html body #ms .ah-wrap{position:relative;overflow:hidden;isolation:isolate;color:#FFFFFF;background:radial-gradient(720px 380px at 78% 0%,rgba(61,72,93,.95),transparent 70%),radial-gradient(700px 360px at 50% 118%,rgba(230,113,90,.5),transparent 68%),radial-gradient(560px 420px at 0% 100%,rgba(181,26,43,.7),transparent 70%),#161E2F}
+html body #ms .hp:before,html body #ms .hr:before,html body #ms .ah-wrap:before{content:'';position:absolute;top:0;right:0;bottom:0;left:0;z-index:-1;background:linear-gradient(rgba(255,165,134,.09) 1px,transparent 1px) 0 0/100% 96px,linear-gradient(90deg,rgba(255,165,134,.09) 1px,transparent 1px) 50% 0/160px 100%;-webkit-mask:radial-gradient(75% 90% at 50% 40%,#000000,transparent);mask:radial-gradient(75% 90% at 50% 40%,#000000,transparent)}
+html body #ms .hp:after,html body #ms .hr:after,html body #ms .ah-wrap:after{content:var(--ghost,"Compounding");position:absolute;left:0;right:0;bottom:-.16em;z-index:-1;text-align:center;white-space:nowrap;font:800 clamp(70px,14vw,200px)/1 'Spectral',serif;letter-spacing:-.04em;color:rgba(255,165,134,.11);pointer-events:none}
+html body #ms .hp h1,html body #ms .hr h1,html body #ms .ah-wrap h1{color:#FFFFFF}
+html body #ms .hp .lead,html body #ms .hr .lead,html body #ms .hr .upd,html body #ms .ah-wrap .lead,html body #ms .hp .crumb,html body #ms .hp .crumb a{color:#CED3DE}
+html body #ms .hp .fr img{border-radius:18px;border:1px solid rgba(255,165,134,.55);box-shadow:0 0 0 10px rgba(255,255,255,.05),0 50px 90px -40px #000000}
+html body #ms .ah-wrap .ah{padding-bottom:90px}
+html body #ms .ah-wrap h1 span:nth-child(3){color:#FFA586}
+html body #ms .ah-wrap .btn.o{color:#FFFFFF!important;border-color:rgba(255,255,255,.55)}
+/* dark bands get glow + glass */
+html body #ms section.dark,html body #ms .rpb{position:relative;background:radial-gradient(800px 420px at 85% 0%,rgba(61,72,93,.8),transparent 70%),radial-gradient(600px 400px at 0% 100%,rgba(181,26,43,.45),transparent 70%),#161E2F}
+html body #ms section.dark .st>div,html body #ms section.dark .pr>div,html body #ms section.dark .cd{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02));border:1px solid rgba(255,165,134,.25);border-radius:16px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+/* closing call to action */
+html body #ms .cta{border-radius:22px;border:1px solid rgba(255,165,134,.4);background:radial-gradient(90% 120% at 80% 130%,rgba(255,165,134,.75),rgba(230,113,90,.25) 35%,transparent 65%),linear-gradient(120deg,#161E2F,#242F49 55%,#B51A2B)}
+html body #ms footer{background:#161E2F;color:#B8BECD;border-top:1px solid rgba(255,165,134,.25)}
+html body #ms footer .r,html body #ms footer .lgl a{color:#FFFFFF}
+html body #ms footer .lgl{border-bottom-color:rgba(255,165,134,.22)}
+html body #ms footer .lgl a:hover,html body #ms footer .lgl a[aria-current]{color:#FFA586}
+html body #ms footer .todo{color:#1B2438}
+html body #ms .toc,html body #ms .sd .bx{border-radius:16px}
+html body #ms .nb nav{gap:20px}
+html body #ms .nb .logo,html body #ms .nb nav>ul>li>a,html body #ms .nb nav>.btn{white-space:nowrap}
+html body #ms .nb nav>ul{gap:22px;font-size:14.5px}
+html body #ms .nb nav>.btn{padding:11px 20px}
+@media(min-width:981px){html body #ms .nb nav>ul>li>a[aria-current]{color:#FFA586}}
+@media(min-width:981px) and (max-width:1140px){html body #ms .nb nav>ul{gap:13px;font-size:13px}html body #ms .nb .logo{font-size:17px}html body #ms .nb nav>.btn{display:none}html body #ms .nb nav>ul>li.mbo{display:block}}
+html body #ms footer p span[style]{color:#1B2438}
+/* ===== MOTION LAYER ===== */
+#ms .bar{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#B51A2B,#E6715A,#FFE1D6);z-index:200;pointer-events:none}
+#ms .dust{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:0}
+#ms .spot{--sx:50%;--sy:50%}
+#ms .spot:hover{background-image:radial-gradient(340px circle at var(--sx) var(--sy),rgba(255,165,134,.2),transparent 65%)!important}
+#ms .wd{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .14em;margin:0 -.04em -.14em}
+#ms .wd>span{display:inline-block;animation:wup .9s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:var(--d)}
+@keyframes wup{from{transform:translateY(115%) rotate(4deg)}}
+#ms .hp:after,#ms .hr:after,#ms .ah-wrap:after{animation:ghost 14s ease-in-out infinite alternate}
+@keyframes ghost{from{translate:-4% 0}to{translate:4% 0}}
+#ms .hp>.w,#ms .hr>.w,#ms .ah-wrap>.w{position:relative;z-index:1}
+#ms .hp .fr{animation:hover3d 8s ease-in-out infinite}
+@keyframes hover3d{0%,100%{transform:perspective(900px) rotateY(-7deg) rotateX(2deg)}50%{transform:perspective(900px) rotateY(3deg) rotateX(-2deg);translate:0 -12px}}
+#ms .cta:after{content:'';position:absolute;top:0;bottom:0;left:-40%;width:30%;background:linear-gradient(100deg,transparent,rgba(255,225,214,.2),transparent);animation:sweep 5s ease-in-out infinite;pointer-events:none}
+@keyframes sweep{0%,30%{left:-40%}80%,100%{left:130%}}
+#ms .btn.gd,#ms .nb .btn{background-size:220% 100%!important;background-image:linear-gradient(110deg,#E6715A 0,#FFA586 30%,#FFE1D6 50%,#FFA586 70%,#E6715A 100%)!important;animation:shine 4.5s linear infinite}
+@keyframes shine{from{background-position:180% 0}to{background-position:-80% 0}}
+@media(prefers-reduced-motion:reduce){#ms *,#ms *:before,#ms *:after{animation:none!important}#ms .dust{display:none}}
+#ms{--ghost:"Markets"}
+#ms .hr{padding:84px 0 96px}
+#ms .live{display:inline-flex;align-items:center;gap:10px;font:600 13px/1 'Public Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+#ms .live i{width:9px;height:9px;border-radius:50%;background:var(--gold)}
+#ms .hr h1 em{font-style:italic;color:var(--gold)}
+#ms .sec{padding:44px 0 88px}
+#ms .tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+#ms .tools input,#ms .tools select{font-size:16px;padding:13px 16px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}
+#ms .tools input{flex:1 1 260px}
+#ms .meta{color:var(--mute);font-size:14px;margin-bottom:16px}
+#ms .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+#ms .card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:10px;transition:.2s}
+#ms .grid .card:hover{transform:translateY(-3px);box-shadow:0 24px 40px -26px rgba(27,36,56,.5)}
+#ms .top{display:flex;gap:12px;align-items:center}
+#ms .ini{width:42px;height:42px;border-radius:6px;background:var(--ink);color:#fff;flex:none;display:grid;place-items:center;font:700 15px 'Spectral',serif;object-fit:contain}
+#ms .name{font:600 18px/1.25 'Spectral',serif}
+#ms .sector{font-size:13px;color:var(--mute)}
+#ms .price{font:700 28px 'Spectral',serif;color:var(--ink)}
+#ms .price small{font:500 12px 'Public Sans',sans-serif;color:var(--mute);margin-left:6px}
+#ms .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+#ms .tag{font-size:12.5px;padding:4px 11px;border-radius:99px;background:#FFE1D6;color:var(--deep);font-weight:600}
+#ms .tag.na{background:transparent;border:1px solid var(--line);color:var(--mute)}
+#ms .card a.btn,#ms #detail a.btn{display:inline;background:none;border:0;padding:0;box-shadow:none;color:var(--deep)!important;font-size:14px;font-weight:600;transform:none}
+#ms .card a.btn:hover,#ms #detail a.btn:hover{background:none;text-decoration:underline;transform:none}
+#ms .cs{font-size:13px;color:var(--mute)}
+#ms .empty{padding:48px;text-align:center;color:var(--mute)}
+#ms a.enq{display:inline-block;background:var(--deep);color:#fff!important;padding:8px 18px;border-radius:4px;border:2px solid var(--deep);font-weight:600;font-size:13.5px;transition:.2s}
+#ms a.enq:hover{background:var(--ink);border-color:var(--ink)}
+#ms [hidden]{display:none!important}
+#ms .lgl{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0 0 18px;font-size:14.5px;padding-bottom:18px;border-bottom:1px solid var(--line)}#ms .lgl a{color:var(--ink);font-weight:500;border-bottom:1px solid transparent;transition:.2s}#ms .lgl a:hover,#ms .lgl a[aria-current]{color:var(--deep);border-bottom-color:var(--gold)}#ms .cpy{margin-top:14px;font-size:13px}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <h1>Unlisted Shares – Indicative Price List</h1>
-  <p class="sub">All unlisted and pre-IPO shares, refreshed automatically every day.</p>
+<div id="ms">
+<header class="nb"><div class="w"><nav><a class="ini" href="index.html"><i></i>The Compounding Labs</a>
+<ul id="mnav"><li class="dd"><a href="index.html#services">Services</a><div class="sub"><a href="private-portfolio-stewardship.html"><b>Private portfolio stewardship</b><small>Portfolios reviewed every quarter</small></a><a href="succession-estate-planning.html"><b>Succession and estate planning</b><small>Wills, trusts and nominations</small></a><a href="family-office-advisory.html"><b>Family office advisory</b><small>Reporting, governance, coordination</small></a><a href="tax-efficient-structuring.html"><b>Tax-efficient structuring</b><small>Exits, capital gains, liquidity</small></a></div></li><li><a href="about.html">About us</a></li><li><a href="index.html#portfolios">Portfolios</a></li><li><a href="index.html#process">How it works</a></li><li><a href="index.html#planner">Planner</a></li><li class="dd on"><a href="news.html">Markets</a><div class="sub"><a href="news.html"><b>Market news</b><small>Live headlines from India and the world</small></a><a href="market-tracker.html"><b>Market tracker</b><small>Indices, commodities and currencies</small></a><a href="mutual-fund-explorer.html"><b>Mutual fund explorer</b><small>NAV, returns, risk and peers for any scheme</small></a><a href="index.html" aria-current="page"><b>Unlisted shares</b><small>Indicative prices and key figures</small></a></div></li><li><a href="index.html#contact">Contact</a></li><li class="mbo"><a href="risk-profiler.html">Risk profiler</a></li></ul>
+<a class="btn" href="risk-profiler.html">Risk profiler</a><button class="mb" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Open menu"><i></i>Menu</button></nav></div></header>
+<section class="hr" style="--ghost:'Unlisted'"><div class="w">
+<div class="live"><i></i>Unlisted shares</div>
+<h1>Every unlisted share, <em>in one place.</em></h1>
+<p class="lead">Indicative prices, key figures and price history for unlisted and pre-IPO shares in India, refreshed every day.</p>
+</div></section>
+<section class="sec"><div class="w">
 
   <div id="detail" hidden></div>
   <div id="list">
@@ -60,18 +232,20 @@
 
   <div class="meta" id="meta">Loading…</div>
   <div class="grid" id="grid"></div>
+  
   </div>
-
-  <footer>
-    <p><b>Disclaimer:</b> Indicative prices, for information only. Not investment advice.</p>
-    <p>Data source: unlistedzone.com</p>
-  </footer>
+</div></section>
+<footer><div class="w">
+<div class="r"><b>The Compounding Labs</b><a href="tel:+919918726777">+91 99187 26777</a><a href="mailto:compoundmyfund@gmail.com">compoundmyfund@gmail.com</a></div><style>#ms .lgl{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0 0 18px;font-size:14.5px;padding-bottom:18px;border-bottom:1px solid var(--line)}#ms .lgl a{color:var(--ink);font-weight:500;border-bottom:1px solid transparent;transition:.2s}#ms .lgl a:hover,#ms .lgl a[aria-current]{color:var(--deep);border-bottom-color:var(--gold)}#ms .cpy{margin-top:14px;font-size:13px}</style><div class="lgl" role="navigation" aria-label="Legal"><a href="terms-and-conditions.html">Terms &amp; Conditions</a><a href="privacy-policy.html">Privacy Policy</a><a href="disclaimer-risk-disclosure.html">Disclaimer &amp; Risk Disclosure</a><a href="grievance-redressal.html">Grievance Redressal</a><a href="cookie-policy.html">Cookie Policy</a><a href="regulatory-disclosures.html">Regulatory Disclosures</a></div>
+<p>Unlisted and pre-IPO shares are illiquid, carry high risk and may be hard to sell. Prices shown are indicative, not offers to buy or sell, and are not investment advice. Please do your own research and consult a SEBI-registered adviser before investing.</p>
+<p class="cpy">Data source: unlistedzone.com. &copy; 2026 The Compounding Labs. All rights reserved.</p>
+</div></footer>
 </div>
-
 <script>
 const $ = id => document.getElementById(id);
 let ALL = [];
 
+const enq = s => `<a class="enq" href="https://wa.me/919918726777?text=${encodeURIComponent("Hi, I would like to enquire about " + s.name + " unlisted shares.")}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Enquire now</a>`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const inr = n => n == null ? "–" : "₹" + n.toLocaleString("en-IN", {maximumFractionDigits: 2});
 const initials = n => n.split(/\s+/).slice(0, 2).map(w => w[0]).join("").toUpperCase();
@@ -90,13 +264,13 @@ function render() {
   $("grid").innerHTML = list.length ? list.map(s => `
     <div class="card" onclick="location.hash='${esc(s.slug)}'" style="cursor:pointer">
       <div class="top">
-        ${s.logo ? `<img class="logo" src="${esc(s.logo)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=logo>${esc(initials(s.name))}</div>'">`
-                 : `<div class="logo">${esc(initials(s.name))}</div>`}
+        ${s.logo ? `<img class="ini" src="${esc(s.logo)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=ini>${esc(initials(s.name))}</div>'">`
+                 : `<div class="ini">${esc(initials(s.name))}</div>`}
         <div><div class="name">${esc(s.name)}</div><div class="sector">${esc(s.sector)}</div></div>
       </div>
       <div class="price">${inr(s.price)}<small>indicative</small></div>
       <div class="row">
-        <span class="tag ${s.status === "Available" ? "" : "na"}">${esc(s.status)}</span>
+        ${s.status === "Available" ? enq(s) : `<span class="tag na">${esc(s.status)}</span>`}
         <a class="btn" href="#${esc(s.slug)}">View details</a>
       </div>
     </div>`).join("") : `<div class="empty">No shares match your search.</div>`;
@@ -106,23 +280,24 @@ function render() {
 
 let DET = {}, HIST = {};
 function chart(h) {
-  if (!h.length) return "<p class='sub'>No price recorded yet.</p>";
+  if (!h.length) return "<p class='cs'>No price recorded yet.</p>";
   const p = h.map(x => x[1]), lo = Math.min(...p), hi = Math.max(...p);
   const X = i => h.length === 1 ? 300 : 10 + i * 580 / (h.length - 1);
   const Y = v => hi === lo ? 100 : 180 - (v - lo) * 160 / (hi - lo);
   return `<svg viewBox="0 0 600 200" style="width:100%" role="img" aria-label="Price history">
     <polyline fill="none" stroke="var(--accent)" stroke-width="2" points="${p.map((v, i) => X(i) + "," + Y(v)).join(" ")}"/>
     ${p.map((v, i) => `<circle cx="${X(i)}" cy="${Y(v)}" r="3" fill="var(--accent)"><title>${esc(h[i][0])}: ${inr(v)}</title></circle>`).join("")}</svg>
-    <p class="sub">${esc(h[0][0])} to ${esc(h[h.length - 1][0])} · low ${inr(lo)} · high ${inr(hi)}</p>`;
+    <p class="cs">${esc(h[0][0])} to ${esc(h[h.length - 1][0])} · low ${inr(lo)} · high ${inr(hi)}</p>`;
 }
 function route() {
   const s = ALL.find(x => x.slug === location.hash.slice(1));
   $("detail").hidden = !s; $("list").hidden = !!s;
   if (!s) return;
   $("detail").innerHTML = `<p><a class="btn" href="#">Back to all shares</a></p>
-    <div class="card"><div class="name">${esc(s.name)}</div><div class="sector">${esc(s.sector)} · ${esc(s.status)}</div>
+    <div class="card"><div class="name">${esc(s.name)}</div><div class="sector">${esc(s.sector)}</div>${s.status === "Available" ? `<p style="margin:6px 0 0">${enq(s)}</p>` : `<div class="sector">${esc(s.status)}</div>`}
     <div class="price">${s.price ? inr(s.price) : "–"}<small>indicative</small></div>${chart(HIST[s.slug] || [])}</div>
-    <div class="grid" style="margin-top:12px">${Object.entries(DET[s.slug] || {}).map(([k, v]) => `<div class="card"><div class="sector">${esc(k)}</div><b>${esc(v)}</b></div>`).join("")}</div>`;
+    ${(DET[s.slug] || {}).about ? `<div class="card" style="margin-top:12px"><h2 style="font-size:20px;margin:0">About ${esc(s.name)}</h2>${esc(DET[s.slug].about).split("\n").map(p => `<p style="margin:0">${p}</p>`).join("")}</div>` : ""}
+    <div class="grid" style="margin-top:12px">${Object.entries(DET[s.slug] || {}).filter(([k]) => k !== "about").map(([k, v]) => `<div class="card"><div class="sector">${esc(k)}</div><b>${esc(v)}</b></div>`).join("")}</div>`;
   scrollTo(0, 0);
 }
 const get = f => fetch("data/" + f, {cache: "no-cache"}).then(r => r.ok ? r.json() : {}).catch(() => ({}));
@@ -142,5 +317,6 @@ fetch("data/shares.json", {cache: "no-cache"})
 
 ["q", "sector", "sort", "avail"].forEach(id => $(id).addEventListener("input", render));
 </script>
+<script>document.querySelector('#ms .mb').onclick=function(){var o=document.querySelector('#ms .nb').classList.toggle('open');this.setAttribute('aria-expanded',o)}</script>
 </body>
 </html>
