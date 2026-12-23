@@ -69,7 +69,8 @@ def parse(html, name=""):
             out["about"] = "\n".join(parts)[:8000]
     for i, t in enumerate(s[:-1]):
         if t in LABELS and t not in out:
-            out[t] = s[i + 1]
+            # the rupee sign can sit in its own tag, so join it with the number after it
+            out[t] = "".join(s[i + 1:i + 3]) if s[i + 1] == "₹" else s[i + 1]
     fin = tables(soup)
     if fin:
         out["fin"] = fin
