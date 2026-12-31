@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30T04:25:15+00:00",
+ "updated": "2026-12-31T04:25:06+00:00",
  "source": "https://unlistedzone.com/shares",
- "count": 275,
+ "count": 276,
  "shares": [
   {
    "slug": "63sats-cybertech-limited",
    "name": "63sats Cybertech Limited",
    "sector": "Cybersecurity",
-   "price": 25.5,
+   "price": 25.25,
    "status": "Available",
    "logo": null,
    "url": "https://unlistedzone.com/shares/63sats-cybertech-limited"
@@ -43,7 +43,7 @@
    "slug": "acko-technology-services-limited",
    "name": "ACKO TECHNOLOGY & SERVICES LIMITED",
    "sector": "Technology",
-   "price": 0.0,
+   "price": 850.0,
    "status": "Available",
    "logo": null,
    "url": "https://unlistedzone.com/shares/acko-technology-services-limited"
@@ -799,7 +799,7 @@
    "slug": "gh2-solar-share-price-buy-sell-online",
    "name": "GH2 Solar Limited",
    "sector": "Renewable Energy",
-   "price": 298.0,
+   "price": 308.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b00d-71ba-abba-40e477cce00e.webp?v=1782954310",
    "url": "https://unlistedzone.com/shares/gh2-solar-share-price-buy-sell-online"
@@ -934,7 +934,7 @@
    "slug": "hella-infra-market-share-price-buy-sell-online",
    "name": "Hella Infra Market Limited",
    "sector": "Construction & Infrastructure",
-   "price": 97500.0,
+   "price": 95000.0,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b002-7c49-ba73-2cbef187a94a.webp?v=1782954305",
    "url": "https://unlistedzone.com/shares/hella-infra-market-share-price-buy-sell-online"
@@ -997,7 +997,7 @@
    "slug": "hindustan-power-exchange-hpx-india-share-price-buy-sell-online",
    "name": "Hindustan Power Exchange Limited (HPX India)",
    "sector": "Energy & Power",
-   "price": 22.75,
+   "price": 22.5,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b012-7cdb-9ffb-35d877eaf6f0.webp?v=1782954311",
    "url": "https://unlistedzone.com/shares/hindustan-power-exchange-hpx-india-share-price-buy-sell-online"
@@ -1492,7 +1492,7 @@
    "slug": "matrix-gas-and-renewables-unlisted-shares",
    "name": "Matrix Gas And Renewables Unlisted Shares",
    "sector": "Energy & Power",
-   "price": 3.75,
+   "price": 5.25,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-afe1-7efb-87d7-55fbbc5ce427.webp?v=1782954279",
    "url": "https://unlistedzone.com/shares/matrix-gas-and-renewables-unlisted-shares"
@@ -1537,7 +1537,7 @@
    "slug": "msei-share-price-buy-sell-unlisted-shares-of-msei-metropolitan-stock-exchange",
    "name": "Metropolitan Stock Exchange (MSEI) Unlisted Shares",
    "sector": "Financial Services",
-   "price": 6.85,
+   "price": 7.25,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-af55-76fd-b9f8-36885e9aa171.webp?v=1782954205",
    "url": "https://unlistedzone.com/shares/msei-share-price-buy-sell-unlisted-shares-of-msei-metropolitan-stock-exchange"
@@ -1879,7 +1879,7 @@
    "slug": "qunu-labs-private-limited",
    "name": "QuNu Labs Private Limited",
    "sector": "Cybersecurity",
-   "price": 0.0,
+   "price": 1075.0,
    "status": "Available",
    "logo": null,
    "url": "https://unlistedzone.com/shares/qunu-labs-private-limited"
@@ -2308,6 +2308,15 @@
    "url": "https://unlistedzone.com/shares/tea-time-unlisted-shares"
   },
   {
+   "slug": "tecso-charge-zone-limited",
+   "name": "Tecso Charge Zone Limited",
+   "sector": "Energy & Power",
+   "price": 0.0,
+   "status": "Available",
+   "logo": null,
+   "url": "https://unlistedzone.com/shares/tecso-charge-zone-limited"
+  },
+  {
    "slug": "tesla-power-equipments-and-projects-limited",
    "name": "Tesla Power Equipments And Projects Limited",
    "sector": "Manufacturing & Engineering",
@@ -2473,7 +2482,7 @@
    "slug": "zepto-share-price-buy-sell-unlisted-shares",
    "name": "Zepto Unlisted Shares (Equity)",
    "sector": "E-Commerce & Internet",
-   "price": 26.5,
+   "price": 25.5,
    "status": "Available",
    "logo": "https://unlistedzone.com/logos/019f092c-b01c-7343-ab3e-9cdadc27ceb8.webp?v=1782954315",
    "url": "https://unlistedzone.com/shares/zepto-share-price-buy-sell-unlisted-shares"
